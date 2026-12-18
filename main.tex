@@ -1,0 +1,1486 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage{array,longtable}
+\ifdefined\pdfglyphtounicode
+\pdfglyphtounicode{parenleftbig}{0028}
+\pdfglyphtounicode{parenrightbig}{0029}
+\pdfglyphtounicode{parenleftBig}{0028}
+\pdfglyphtounicode{parenrightBig}{0029}
+\pdfglyphtounicode{producttext}{220F}
+\pdfglyphtounicode{productdisplay}{220F}
+\pdfglyphtounicode{summationtext}{2211}
+\pdfglyphtounicode{summationdisplay}{2211}
+\pdfglyphtounicode{integraltext}{222B}
+\pdfglyphtounicode{integraldisplay}{222B}
+\pdfglyphtounicode{uniontext}{22C3}
+\pdfglyphtounicode{uniondisplay}{22C3}
+\pdfglyphtounicode{intersectiontext}{22C2}
+\pdfglyphtounicode{intersectiondisplay}{22C2}
+\pdfglyphtounicode{coproducttext}{2210}
+\pdfglyphtounicode{coproductdisplay}{2210}
+\pdfglyphtounicode{bracketleftbig}{005B}
+\pdfglyphtounicode{bracketrightbig}{005D}
+\pdfglyphtounicode{bracketleftBig}{005B}
+\pdfglyphtounicode{bracketrightBig}{005D}
+\pdfglyphtounicode{braceleftbig}{007B}
+\pdfglyphtounicode{bracerightbig}{007D}
+\pdfglyphtounicode{braceleftBig}{007B}
+\pdfglyphtounicode{bracerightBig}{007D}
+\pdfglyphtounicode{parenleftbigg}{0028}
+\pdfglyphtounicode{parenrightbigg}{0029}
+\pdfglyphtounicode{parenleftBigg}{0028}
+\pdfglyphtounicode{parenrightBigg}{0029}
+\pdfglyphtounicode{vextendsingle}{007C}
+\pdfglyphtounicode{vextenddouble}{2016}
+\pdfglyphtounicode{radicalbig}{221A}
+\pdfglyphtounicode{radicalBig}{221A}
+\pdfglyphtounicode{radicalbigg}{221A}
+\pdfglyphtounicode{radicalBigg}{221A}
+\pdfglyphtounicode{braceleftbigg}{007B}
+\pdfglyphtounicode{braceleftBigg}{007B}
+\pdfglyphtounicode{bracerightbigg}{007D}
+\pdfglyphtounicode{bracerightBigg}{007D}
+\pdfglyphtounicode{bracketleftbigg}{005B}
+\pdfglyphtounicode{bracketleftBigg}{005B}
+\pdfglyphtounicode{bracketrightbigg}{005D}
+\pdfglyphtounicode{bracketrightBigg}{005D}
+\pdfglyphtounicode{angbracketleftbig}{27E8}
+\pdfglyphtounicode{angbracketleftBig}{27E8}
+\pdfglyphtounicode{angbracketleftbigg}{27E8}
+\pdfglyphtounicode{angbracketleftBigg}{27E8}
+\pdfglyphtounicode{angbracketrightbig}{27E9}
+\pdfglyphtounicode{angbracketrightBig}{27E9}
+\pdfglyphtounicode{angbracketrightbigg}{27E9}
+\pdfglyphtounicode{angbracketrightBigg}{27E9}
+\pdfglyphtounicode{floorleftbig}{230A}
+\pdfglyphtounicode{floorleftBig}{230A}
+\pdfglyphtounicode{floorleftbigg}{230A}
+\pdfglyphtounicode{floorleftBigg}{230A}
+\pdfglyphtounicode{floorrightbig}{230B}
+\pdfglyphtounicode{floorrightBig}{230B}
+\pdfglyphtounicode{floorrightbigg}{230B}
+\pdfglyphtounicode{floorrightBigg}{230B}
+\pdfglyphtounicode{ceilingleftbig}{2308}
+\pdfglyphtounicode{ceilingleftBig}{2308}
+\pdfglyphtounicode{ceilingleftbigg}{2308}
+\pdfglyphtounicode{ceilingleftBigg}{2308}
+\pdfglyphtounicode{ceilingrightbig}{2309}
+\pdfglyphtounicode{ceilingrightBig}{2309}
+\pdfglyphtounicode{ceilingrightbigg}{2309}
+\pdfglyphtounicode{ceilingrightBigg}{2309}
+\pdfglyphtounicode{hatwide}{005E}
+\pdfglyphtounicode{hatwider}{005E}
+\pdfglyphtounicode{hatwidest}{005E}
+\pdfglyphtounicode{mapsto}{21A6}
+\pdfglyphtounicode{tildewide}{007E}
+\pdfglyphtounicode{tildewider}{007E}
+\pdfglyphtounicode{tildewidest}{007E}
+\pdfgentounicode=1
+\fi
+\ifdefined\pdfglyphtounicode
+\pdfglyphtounicode{parenleftbig}{0028}
+\pdfglyphtounicode{parenrightbig}{0029}
+\pdfglyphtounicode{parenleftBig}{0028}
+\pdfglyphtounicode{parenrightBig}{0029}
+\pdfglyphtounicode{producttext}{220F}
+\pdfglyphtounicode{productdisplay}{220F}
+\pdfglyphtounicode{summationtext}{2211}
+\pdfglyphtounicode{summationdisplay}{2211}
+\pdfglyphtounicode{integraltext}{222B}
+\pdfglyphtounicode{integraldisplay}{222B}
+\pdfglyphtounicode{uniontext}{22C3}
+\pdfglyphtounicode{uniondisplay}{22C3}
+\pdfglyphtounicode{intersectiontext}{22C2}
+\pdfglyphtounicode{intersectiondisplay}{22C2}
+\pdfglyphtounicode{coproducttext}{2210}
+\pdfglyphtounicode{coproductdisplay}{2210}
+\pdfglyphtounicode{bracketleftbig}{005B}
+\pdfglyphtounicode{bracketrightbig}{005D}
+\pdfglyphtounicode{bracketleftBig}{005B}
+\pdfglyphtounicode{bracketrightBig}{005D}
+\pdfglyphtounicode{braceleftbig}{007B}
+\pdfglyphtounicode{bracerightbig}{007D}
+\pdfglyphtounicode{braceleftBig}{007B}
+\pdfglyphtounicode{bracerightBig}{007D}
+\pdfglyphtounicode{parenleftbigg}{0028}
+\pdfglyphtounicode{parenrightbigg}{0029}
+\pdfglyphtounicode{parenleftBigg}{0028}
+\pdfglyphtounicode{parenrightBigg}{0029}
+\pdfglyphtounicode{vextendsingle}{007C}
+\pdfglyphtounicode{vextenddouble}{2016}
+\pdfglyphtounicode{radicalbig}{221A}
+\pdfglyphtounicode{radicalBig}{221A}
+\pdfglyphtounicode{radicalbigg}{221A}
+\pdfglyphtounicode{radicalBigg}{221A}
+\pdfglyphtounicode{braceleftbigg}{007B}
+\pdfglyphtounicode{braceleftBigg}{007B}
+\pdfglyphtounicode{bracerightbigg}{007D}
+\pdfglyphtounicode{bracerightBigg}{007D}
+\pdfglyphtounicode{bracketleftbigg}{005B}
+\pdfglyphtounicode{bracketleftBigg}{005B}
+\pdfglyphtounicode{bracketrightbigg}{005D}
+\pdfglyphtounicode{bracketrightBigg}{005D}
+\pdfglyphtounicode{angbracketleftbig}{27E8}
+\pdfglyphtounicode{angbracketleftBig}{27E8}
+\pdfglyphtounicode{angbracketleftbigg}{27E8}
+\pdfglyphtounicode{angbracketleftBigg}{27E8}
+\pdfglyphtounicode{angbracketrightbig}{27E9}
+\pdfglyphtounicode{angbracketrightBig}{27E9}
+\pdfglyphtounicode{angbracketrightbigg}{27E9}
+\pdfglyphtounicode{angbracketrightBigg}{27E9}
+\pdfglyphtounicode{floorleftbig}{230A}
+\pdfglyphtounicode{floorleftBig}{230A}
+\pdfglyphtounicode{floorleftbigg}{230A}
+\pdfglyphtounicode{floorleftBigg}{230A}
+\pdfglyphtounicode{floorrightbig}{230B}
+\pdfglyphtounicode{floorrightBig}{230B}
+\pdfglyphtounicode{floorrightbigg}{230B}
+\pdfglyphtounicode{floorrightBigg}{230B}
+\pdfglyphtounicode{ceilingleftbig}{2308}
+\pdfglyphtounicode{ceilingleftBig}{2308}
+\pdfglyphtounicode{ceilingleftbigg}{2308}
+\pdfglyphtounicode{ceilingleftBigg}{2308}
+\pdfglyphtounicode{ceilingrightbig}{2309}
+\pdfglyphtounicode{ceilingrightBig}{2309}
+\pdfglyphtounicode{ceilingrightbigg}{2309}
+\pdfglyphtounicode{ceilingrightBigg}{2309}
+\pdfglyphtounicode{hatwide}{005E}
+\pdfglyphtounicode{hatwider}{005E}
+\pdfglyphtounicode{hatwidest}{005E}
+\pdfglyphtounicode{mapsto}{21A6}
+\pdfgentounicode=1
+\fi
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Pp}{\mathbb P}
+\newcommand{\E}{\mathbb E}
+\newcommand{\F}{\mathbb F}
+\newcommand{\TV}{\mathrm{TV}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\dd}{\delta}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[hidelinks,hyperfootnotes=false]{hyperref}
+\title{Total variation cutoff for the stochastic sandpile on an interval}
+\author{Yitzchak Shmalo\thanks{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer
+Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Research done in partnership with Axia
+(BRAG Research Partnership).}}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Campailla, Kaiser, Sava-Huss and \"Uberbacher proved that the
+driven-dissipative stochastic sandpile on an interval of length \(m\),
+with uniform additions and independent jumps, mixes in time of order
+\(m\). They conjectured that its stationary particle density converges,
+that the mixing time divided by \(m\) converges to the same limit, and
+that the chain has cutoff. We prove all three conjectures. There is a
+constant \(\rho\in[3/4,1]\) such that the stationary number of
+particles divided by \(m\) converges to \(\rho\) in probability and in
+mean, and for every fixed \(\varepsilon\in(0,1)\) the total variation
+mixing time satisfies \(t_m(\varepsilon)/m\to\rho\). We also show
+\(t_m(\varepsilon)\le m+O_\varepsilon(\sqrt m)\), with the same bound
+for the mixing time in separation.
+\end{abstract}
+
+\noindent\textit{Keywords:} stochastic sandpile, abelian network, cutoff, mixing time, absorbing-state phase transition.
+
+\noindent\textit{MSC 2020:} 60J10, 60K35, 82C22.
+
+
+\section{Model and result}\label{sec:model}
+\leavevmode\phantomsection\label{nt:42}Let \(m\ge 2\) be an integer, and write \(I_m=\{1,\ldots,m-1\}\).
+\leavevmode\phantomsection\label{nt:43}A particle arriving at either \(0\) or \(m\) is absorbed. Each
+\leavevmode\phantomsection\label{nt:44}toppling at a site holding at least two particles moves two particles
+independently to uniformly chosen neighbors. A step consists of
+\leavevmode\phantomsection\label{nt:46}adding a particle at a uniform site of \(\{0,\ldots,m\}\) and
+stabilizing so that each site in \(I_m\) holds at most one particle.
+\leavevmode\phantomsection\label{nt:48}Let \(P_m\) be the transition kernel on \(\Sigma_m=\{0,1\}^{I_m}\)
+\leavevmode\phantomsection\label{nt:49}and \(\pi_m\) its unique stationary distribution. For probability
+\leavevmode\phantomsection\label{nt:50}laws \(\mu,\nu\) on a finite space, write
+\(\|\mu-\nu\|_{\TV}=\tfrac12\sum_z |\mu(z)-\nu(z)|\).
+\leavevmode\phantomsection\label{nt:52}For \(0<\varepsilon<1\), let \(t_m(\varepsilon)\) be the least
+nonnegative integer \(t\) for which
+\leavevmode\phantomsection\label{nt:54}\(\|P_m^t(\eta,\cdot)-\pi_m\|_{\TV}\le\varepsilon\)
+\leavevmode\phantomsection\label{nt:55}for every \(\eta\in\Sigma_m\). The separation distance at time \(t\)
+is the least \(a\in[0,1]\) for which
+\(P_m^t(\eta,\cdot)\ge (1-a)\pi_m\) for all \(\eta\), where a
+measure inequality is pointwise.
+
+\leavevmode\phantomsection\label{nt:60}Put \(n=m-1\) and let \(S_n\) be the number of particles under
+\(\pi_m\). Campailla, Kaiser, Sava-Huss and \"Uberbacher
+\cite[Theorem~1.2]{CKSU} give linear-order mixing bounds.
+We prove that the stationary density has a limit and that the
+mixing time is asymptotic to that density times \(m\), whatever the
+tolerance. This answers their Conjectures 5.1, 5.3 and 5.4.
+
+\begin{theorem}\label{thm:cut}
+\leavevmode\phantomsection\label{nt:68}There exists a constant \(\rho\in[3/4,1]\) such that
+\[
+ S_n/n\longrightarrow\rho\quad\text{in probability},\qquad
+ \E S_n/n\longrightarrow\rho,\qquad
+ t_m(\varepsilon)/m\longrightarrow\rho
+ \quad(0<\varepsilon<1).
+\]
+In particular, for every fixed \(0<\varepsilon<1/2\),
+\(t_m(\varepsilon)/t_m(1-\varepsilon)\to1\).
+\end{theorem}
+
+\leavevmode\phantomsection\label{nt:79}Thus the chain needs about \(\rho m\) additions to forget its
+starting state, which is the number of additions needed to fill the
+interval to its stationary density, and the distance to stationarity
+drops from near one to near zero within \(o(m)\) steps.
+
+For activated random walk, Hoffman, Johnson and Junge
+\cite[Sections 4--8]{HJJ} use a spatial recursion, superadditivity
+and a box estimate, and Hoffman, Johnson, Junge and Meisel
+\cite[Section 3]{HJJM} use future activity to justify early moves.
+Forien \cite[Proposition 1]{For} gives a different superadditivity
+argument for that model. Here the two-particle rule imposes a parity
+condition on the spatial recursion. Allowing negative formal masses
+makes it possible to join paths by pointwise minima. Retaining a
+uniform parity after moving extra particles is a separate issue,
+handled by the sign walk of \cite{CKSU}.
+The bound \(t_m(\varepsilon)\le m+O_\varepsilon(\sqrt m)\) and its
+separation form are Theorem~\ref{thm:main} in Appendix~\ref{sec:sep}.
+A table of symbols follows the references.
+
+\paragraph{Earlier work.} The driven-dissipative chain on an interval
+was studied by Campailla, Kaiser, Sava-Huss and \"Uberbacher
+\cite{CKSU}. Their Theorem~1.2 shows that \(t_m(\varepsilon)/(m-1)\)
+has \(\liminf\) at least \(1/2\) and a finite \(\limsup\), and their
+Proposition~4.2, a form of the exact sampling theorem of Campailla and
+Forien \cite[Theorem~2.3]{CF}, identifies \(\pi_m\) through stabilization from full
+occupancy. On complete graphs Campailla and Forien showed that the
+asymptotic density equals \(1/2\) \cite{CF}, and Z.~He \cite{He1} proved
+that the driven chain mixes in a number of additions of the order of
+the number of vertices. On a star whose sink is a leaf, Z.~He \cite{He2}
+proved mixing in linear time without cutoff. This concerns the
+question on trees raised after \cite[Conjecture~5.4]{CKSU}. Selig
+\cite{Sel} described the recurrent states of a stochastic sandpile on
+complete graphs in which an unstable vertex sends a grain to each
+neighbor independently. These results leave open the leading constant
+of the mixing time on the interval, which Theorem~\ref{thm:cut}
+identifies.
+
+\section{Departure counts and least action}\label{sec:least}
+\leavevmode\phantomsection\label{nt:117}At each site take an independent infinite stack of independent
+\leavevmode\phantomsection\label{nt:118}fair directions. A half-toppling uses the next direction to move one
+particle and toggles a phase bit at the departure site. A departure
+is legal with two or more particles, or with one particle and bit one.
+\leavevmode\phantomsection\label{nt:121}No departure is legal at an empty site. Initial bits are denoted by
+\(p_i\in\{0,1\}\). From zero bits one can use consecutive pairs
+at the same site to implement ordinary topplings.
+\leavevmode\phantomsection\label{nt:124}Write \(a_i\) for the initial count. For a nonnegative integer
+odometer \(u=(u_i)\), meaning a list of numbers of departures,
+\leavevmode\phantomsection\label{nt:126}let \(L_i,R_i\) count lefts and rights in the first \(u_i\)
+\leavevmode\phantomsection\label{nt:127}directions at \(i\). Set \(R_0=L_{n+1}=0\). The formal mass at \(i\) is
+\begin{equation}\label{eq:flux}
+ y_i=a_i+R_{i-1}+L_{i+1}-L_i-R_i
+     =a_i+s_{i+1}-s_i,\qquad s_i=L_i-R_{i-1}.
+\end{equation}
+
+\begin{lemma}\label{lem:least}
+\leavevmode\phantomsection\label{nt:134}If \(y_i\le 1-((p_i+u_i)\bmod 2)\) at every site, every legal
+execution has odometer at most \(u\), even if some \(y_i<0\).
+Legal stabilization exists almost surely and is unique in counts
+and odometer. If the legal stabilization uses a departure at a
+particular nonempty site, performing one departure there first,
+even illegally, and then stabilizing legally gives the same result.
+\end{lemma}
+\begin{proof}
+Just before a first violation at \(i\), exactly \(u_i\) moves there
+have occurred. The bit agrees with the one in the inequality, and
+arrivals are at most those used to define \(y_i\). Hence the move is
+illegal. Fix the legal rule that always performs a departure at the
+\leavevmode\phantomsection\label{nt:146}leftmost site where one is legal. The total mass in the box never
+increases, so it stays at most \(\bar a=\sum_i a_i\). A departure that
+uses a left instruction lowers the sum of the positions of the
+particles by one, and this sum is at most \(n\bar a\). Hence if at
+every site the next \(n\bar a\) unused directions are lefts, the
+execution stops within \(n\bar a\) further departures. Given the
+\leavevmode\phantomsection\label{nt:152}execution up to any time these directions are fresh, so this happens
+with probability at least \(q_0=2^{-n^2\bar a}\). Applying this after
+\(kn\bar a\) departures for \(k=0,1,\ldots\), the probability that the
+execution has not stopped after \(kn\bar a\) departures is at most
+\((1-q_0)^k\), and the execution stops almost surely. The zero-mass
+case is immediate. Comparing legal
+completions in both directions proves uniqueness. The same argument
+shows monotonicity of the legal odometer under adding particles
+with the bits fixed, by replaying the smaller execution.
+
+\leavevmode\phantomsection\label{nt:162}For the last assertion let \(u\) now be the legal stabilization
+odometer and \(e_i\) the unit vector at the site. After the forced
+move, \(u-e_i\) satisfies the displayed stability inequalities
+on the remaining stacks. The new legal completion is bounded by
+\(u-e_i\), while adjoining the first move to that completion gives
+a stable list for the original input, hence a list at least \(u\).
+This proves equality.
+\end{proof}
+
+\leavevmode\phantomsection\label{nt:171}The output of stabilization with arbitrary bits means just its
+particle counts. With zero initial bits, adding all particles before
+stabilizing agrees in law with sequential additions and stabilization
+because earlier additions preserve legality of prescribed moves
+and paired moves restore zero bits. With full occupancy and independent
+uniform bits the output has law \(\pi_m\). This is the exact sampling
+theorem of Campailla and Forien \cite[Theorem~2.3]{CF} in the form of
+\cite[Proposition~4.2]{CKSU}. Indeed, extra particles added before stabilization
+can each be walked to a sink legally since every site retains its
+original particle. Their departure parities translate a uniform
+bit vector independently of it. The unused stacks are fresh.
+Alternatively, stabilizing full occupancy first gives zero final
+bits, since an initially occupied site ending empty has last departed
+legally from one particle with bit one. Thus the output law is
+invariant under additions. Uniqueness also follows from access to
+the full state by filling vacancies.
+
+\section{A spatial maximum}\label{sec:max}
+\leavevmode\phantomsection\label{nt:189}A column is an ordered set of pairs \((L,R)\) of possible departure
+counts at one site. We extend it to both sides of the origin.
+\leavevmode\phantomsection\label{nt:191}Independently for each \(l\in\Z\), take a variable \(G_l\)
+\leavevmode\phantomsection\label{nt:192}with \(\Pp(G_l=j)=2^{-j-1}\) for \(j\ge0\). Define \(B(0)=0\) and
+\(B(l+1)-B(l)=G_l\) for all integers \(l\). Before imposing parity
+the column consists of the pairs below, with \(l\) a left count and \(r\) a right count,
+\[
+ (l,r),\qquad B(l)\le r\le B(l+1),\quad l,r\in\Z .
+\]
+At \(l\ge0\) this is precisely the path of counts in a fair stack,
+\leavevmode\phantomsection\label{nt:199}since \(G_l\) counts rights before the next left. Keep only pairs
+with \(l+r\equiv p\pmod2\), called admissible. In the extended
+model \(p\) is an independent fair bit. All columns are independent.
+In either coordinate consecutive admissible pairs have increments
+in \(\{0,1,2\}\), and both coordinates tend to the respective
+infinities almost surely. In particular every two consecutive
+integer levels in either coordinate contain an admissible pair.
+\leavevmode\phantomsection\label{nt:206}The coordinatewise order makes each column totally ordered. We write \((l,r)\le(l',r')\) when
+\(l\le l'\) and \(r\le r'\).
+
+\leavevmode\phantomsection\label{nt:209}A path of length \(k\) starts with a pair \((R_0,s_0)=(r,s)\)
+\leavevmode\phantomsection\label{nt:210}of arbitrary integers. Use fresh columns \(1,\ldots,k\) and
+given integer inputs \(a_0,\ldots,a_{k-1}\). At each step choose
+\leavevmode\phantomsection\label{nt:212}an admissible pair \((L_j,R_j)\) in column \(j\) subject to
+\begin{equation}\label{eq:path}
+ s_j=L_j-R_{j-1},\qquad y_{j-1}=a_{j-1}+s_j-s_{j-1}\le1.
+\end{equation}
+\leavevmode\phantomsection\label{nt:216}The starting pair is simply boundary data for this recursion.
+\leavevmode\phantomsection\label{nt:217}Its terminal state is \((R_k,s_k)\). Its score is
+\(\sum_{i=0}^{k-1}y_i=\sum_{i=0}^{k-1}a_i+s_k-s_0\).
+In particular step \(j\) uses the new column to settle the
+inequality at the preceding site.
+\leavevmode\phantomsection\label{nt:221}There is always a choice with \(y_{j-1}\in\{0,1\}\).
+Let \(X_k\) be the maximum score, allowing negative outputs.
+It lies in \([0,k]\). To achieve the maximum one can restrict to
+\(y_{j-1}\ge 1-k\), since all other outputs are at most one.
+There are finitely many choices under this restriction almost surely.
+Ties can be resolved lexicographically.
+
+\begin{lemma}\label{lem:translate}
+The law of \(X_k\) is independent of the start and inputs. More
+generally translating a whole set of starting pairs by one common
+vector and changing the inputs preserves the joint path law in
+output coordinates. The terminal pairs change by a common translation
+\leavevmode\phantomsection\label{nt:233}under this correspondence. Also
+\[
+ \rho:=\sup_{k\ge1}\E X_k/k\in[3/4,1],\qquad X_k/k\to\rho
+ \quad\text{in probability}.
+\]
+\end{lemma}
+\begin{proof}
+\leavevmode\phantomsection\label{nt:240}At any integer \(b\) fixed before viewing the next column,
+subtracting \((b,B(b))\) from that column preserves its law.
+The run lengths shift and the phase changes by \(b+B(b)\) modulo
+two, still fair conditional on all run lengths. To compare two
+\leavevmode\phantomsection\label{nt:244}recursions, let \(d_R,d_s\) be the current shifts, original minus
+new, common to all paths. For equal outputs the next slope shift
+\leavevmode\phantomsection\label{nt:246}is \(d_s'=d_s-a_{j-1}+a'_{j-1}\), where primes denote the new
+inputs. The required left shift is \(b=d_R+d_s'\). Translating
+the original column as above gives the new column and resets
+\(d_R\) to \(B(b)\). Each translated column has its original law
+conditionally on the earlier columns. This proves all the asserted
+invariances.
+
+Concatenating maximizing paths gives stochastic domination of
+\(X_{k+l}\) over a sum of independent copies of \(X_k,X_l\), by
+conditioning on the first \(k\) columns. For one step, the left
+level giving output one fails to have an admissible pair precisely
+when its run is empty and its first pair has the wrong parity.
+The two independent conditions each have probability \(1/2\).
+Thus \(\E X_1=3/4\), and in fact \(\rho\ge3/4\).
+Concatenating fixed-length maximizing blocks, with a nonnegative
+score on the remainder, gives
+\leavevmode\phantomsection\label{nt:262}\(\Pp(X_k/k<\rho-\dd)\to0\) for each \(\dd>0\) by the law of
+\leavevmode\phantomsection\label{nt:263}large numbers. Boundedness gives \(\E(\rho-X_k/k)_+\to0\).
+Since \(\E X_k/k\le\rho\), the mean positive deviation tends to
+zero as well. Here \(z_+=\max(z,0)\).
+\end{proof}
+
+\section{Uniform control of paths}\label{sec:paths}
+We use an estimate on the unfiltered columns. Subscripts on
+\(B,G\) identifying the column are included as needed.
+
+\begin{lemma}\label{lem:shape}
+\leavevmode\phantomsection\label{nt:273}Fix \(C>0\). With probability tending to one as the integer \(N\)
+tends to infinity, every sequence of pairs from at most \(N\)
+consecutive columns within \(1,\ldots,N\) with
+\(|L_i|\le CN^2\) and \(|L_{i+1}-R_i|\le CN\)
+satisfies
+\[
+ \left|\sum_i(R_i-L_i)\right|=o(N^2)
+\]
+uniformly, including over subintervals. On the same event each
+\(|R_i-L_i|\le 2N\log N\) in this range, and a bound on \(|R_i|\)
+by \((C/2)N^2\) implies \(|L_i|\le CN^2\).
+\end{lemma}
+\begin{proof}
+\leavevmode\phantomsection\label{nt:286}A sum of \(v\ge1\) independent centered run lengths, with either
+sign on each summand, has two-sided tail at \(t>0\) bounded by
+\(2\exp[-c\min(t^2/v,t)]\) for an absolute \(c>0\). Indeed the
+\leavevmode\phantomsection\label{nt:289}centered moment generating function \(e^{-z}/(2-e^z)\) has log
+bounded by a constant times \(z^2\) near zero. Apply the exponential
+Markov bound with a sufficiently small constant times
+\leavevmode\phantomsection\label{nt:292}\(\min(t/v,1)\). Write \(D_i(l)=B_i(l)-l\). The following
+\leavevmode\phantomsection\label{nt:293}estimates hold simultaneously with probability tending to one
+by this tail bound and polynomial union bounds, over
+\(|l|,|l'|\le (C+1)N^2\) and all columns.
+\begin{align*}
+ |D_i(l)|&\le N\log N,\qquad G_{i,l}\le (\log N)^2,\\
+ |D_i(l)-D_i(l')|&\le N^{15/16}
+       &&\text{if }|l-l'|\le N^{7/4},\\
+ \left|\sum_{i\in J}D_i(l)\right|&\le N^{11/8}
+       &&\text{for each consecutive }J,\ |J|\le\sqrt N .
+\end{align*}
+The last two estimates use at most \(N^{7/4}\) and
+\((C+1)N^{5/2}\) summands respectively. The individual estimate
+and column ordering give the two coordinate bounds in the lemma,
+using levels near \(\pm CN^2\) for the inverse bound. Split the
+\leavevmode\phantomsection\label{nt:307}sequence into pieces of length \(\lfloor\sqrt N\rfloor\) and a
+possible remainder. Within each piece the left coordinate varies by
+at most \(\sqrt N(2N\log N+CN)\le N^{7/4}\) eventually. Replace
+it by its first level in the piece and use the last estimate.
+The total error and sum are bounded by
+\(N(N^{15/16}+(\log N)^2)+O(\sqrt N)N^{11/8}=o(N^2)\).
+\end{proof}
+
+\begin{lemma}\label{lem:box}
+\leavevmode\phantomsection\label{nt:316}For every \(\gamma>0\) the probability that some path of length
+\(k\) from some integer start in \([0,k^2]\times[0,k]\)
+has score at least \((\rho+\gamma)k\) tends to zero. The same
+bound holds for any translate of this rectangle and any fixed inputs.
+\end{lemma}
+\begin{proof}
+\leavevmode\phantomsection\label{nt:322}By Lemma~\ref{lem:translate} use zero inputs. Fix
+\(0<\theta<\min(1/4,\gamma/10)\) and \(h=\lfloor\theta k\rfloor\).
+A bounded number, depending only on \(\theta\), of translates of
+\([0,h^2/4]\times[0,h/4]\) covers the rectangle for large \(k\).
+Treat one small rectangle translated to the origin.
+Prepend \(h\) independent columns numbered \(1,\ldots,h\).
+\leavevmode\phantomsection\label{nt:328}From the single start \((-2h^2,4h)\) run a forward path choosing
+only outputs zero or one. Then \(4h\le s_i\le5h\), so
+\[
+ R_1=-2h^2+o(h^2),\qquad R_h\ge 2h^2-o(h^2)
+\]
+by Lemma~\ref{lem:shape}. Here and in the following construction
+we may take \(C=40\) in that lemma with \(N=h\). For the forward
+path a first exit from \(|L_i|\le 20h^2\) is impossible on this
+event for large \(h\), by summing the slopes and the errors up to
+the preceding index.
+
+\leavevmode\phantomsection\label{nt:339}For each target \((r,s)\) in the small rectangle, construct a
+second list backwards. At column \(h\) take an admissible pair
+with right coordinate \(r'\in\{r-1,r\}\). At column \(h-1\)
+choose an admissible right coordinate so that
+\(s_h\in\{\lfloor h/2\rfloor,\lfloor h/2\rfloor+1\}\).
+Continue backwards, choosing \(R_{j-1}\) so that
+\(s_j\in\{s_{j+1}-1,s_{j+1}\}\) for \(j=h-1,\ldots,2\).
+All choices exist by the two-level property. These pairs satisfy
+the output inequalities at sites \(2,\ldots,h-1\).
+Here \(|s_j|\le h\) for large \(h\), and
+\(R_1\ge r'-h^2-o(h^2)\), by summing backwards. In this direction
+the first-exit argument uses \(|R_i|\le 20h^2\) and the inverse
+bound in Lemma~\ref{lem:shape} to control \(L_i\) before computing
+\(R_{i-1}\). All estimates hold simultaneously for every target.
+
+Take the smaller pair in each column of the two lists. It is the
+forward pair at column 1 and the backward pair at column \(h\).
+At interior sites the formal output stays at most one because
+keeping the chosen pair and decreasing either neighboring arrival
+count can only decrease the output in \eqref{eq:flux}. The same observation
+at site 1 uses the forward boundary data. Thus the first \(h\)
+steps are valid, with final right coordinate \(r'\) and final
+slope at least \(\lfloor h/2\rfloor\), since the preceding right
+coordinate can only have decreased.
+
+Append the columns of any target path, keeping its chosen pairs.
+The first new slope increases from the target path's first slope
+by \(r-r'\in\{0,1\}\). The first new output is at most one
+since the incoming slope is at least \(s+r-r'\) for large \(h\).
+The next output can only decrease and all later ones are unchanged.
+For \(k\ge2\) the final slope is exactly that of the target path.
+By telescoping, the combined score is the target score plus
+\(s-4h\). A target score of at least \((\rho+\gamma)k\)
+therefore implies
+\(X_{k+h}\ge (\rho+\gamma)k-4h\) on the stated event.
+The right side exceeds \(\rho(k+h)+\gamma k/2\).
+Lemma~\ref{lem:translate} and a finite union bound finish the proof.
+\end{proof}
+
+\section{Large left counts and prescribed phases}\label{sec:left}
+We now use ordinary one-sided stacks with any deterministic bits.
+An admissible pair again has total parity equal to the prescribed bit.
+The following estimate is only for paths with actual outputs zero or
+one.
+
+\begin{lemma}\label{lem:tail}
+\leavevmode\phantomsection\label{nt:385}Given \(\gamma>0\) there exist an integer \(H\ge1\) and
+constants \(C,c>0\) such that for every length \(q\), fixed
+starting pair, inputs and bits, the probability of any path with
+\[
+ L_j\ge H\ (1\le j\le q),\quad
+ y_i\in\{0,1\}\ (0\le i<q),\qquad
+ \sum_{i=0}^{q-1} y_i\ge(\rho+\gamma)q
+\]
+is at most \(Ce^{-cq}\). The inputs may be any fixed integers.
+\end{lemma}
+\begin{proof}
+It suffices to treat \(0<\gamma<1\).
+\leavevmode\phantomsection\label{nt:397}Use a block length \(k\) and partition the integer plane into
+translates of \([0,k^2)\times[0,k)\) on its rectangular grid.
+\leavevmode\phantomsection\label{nt:399}For one starting box let \(Z\) count the terminal boxes reachable
+in \(k\) steps with the indicated left constraint and binary
+outputs. Call the block bad for this box if such a path has score
+at least \((\rho+\gamma/2)k\).
+
+First consider ideal extended columns with independent fair phases
+and omit the left constraint. For these columns, uniformly in the
+starting box and inputs, \(\E Z^2\) is bounded by an absolute
+constant. Indeed translate to zero start box and zero inputs by
+Lemma~\ref{lem:translate}, allowing a common translation of the
+\leavevmode\phantomsection\label{nt:409}endpoints relative to the grid. Then \(|s_j|\le 2k\). Let
+\(M_0=k^2\) and define
+\[
+ M_j=M_{j-1}+2k+W_j(M_{j-1}+2k),\quad
+ W_j(v)=\max_{|l|\le v}\big(|B_j(l)-l|+G_{j,l}\big).
+\]
+\leavevmode\phantomsection\label{nt:415}This bounds all \(|R_j|\) by induction. For each integer \(v\ge0\),
+\(\E W_j(v)^2\le C(v+1)\) by Doob's square maximal inequality
+on the two centered walks and by bounding the maximum squared run
+by a sum of squared runs. With \(x_j=(\E M_j^2)^{1/2}\), independence
+of the next column and the triangle inequality give
+\[
+ x_j\le x_{j-1}+2k+C\sqrt{x_{j-1}+2k+1}.
+\]
+Since \(x_j\) is nondecreasing,
+\(x_k\le3k^2+Ck\sqrt{x_k+2k+1}\), hence \(x_k=O(k^2)\).
+Any translate of the resulting terminal rectangle meets at most
+\(C(1+M_k/k^2)\) grid boxes. The probability of a bad block
+in this ideal model tends to zero by Lemma~\ref{lem:box}.
+
+Here is the change of law needed to use these two estimates.
+\leavevmode\phantomsection\label{nt:430}In a real column at the first pair with left count \(H\), translate
+the origin to \((H,B(H))\). The new bit is
+\(p-H-B(H)\bmod2\). Its two probabilities are
+\((1\pm3^{-H})/2\), since \(\E(-1)^{G_l}=1/3\).
+It is independent of the runs from level \(H\) onwards. Change the
+law of the prefix by making this bit fair and keeping the conditional
+law of the prefix given the bit. Independently extend the translated
+column to negative levels by fresh runs. It now has the ideal law,
+although its bit can be correlated with the translation \(B(H)\).
+
+\leavevmode\phantomsection\label{nt:440}To see explicitly why the correlation does not matter, give the
+starting box lower corner \((r,s)\) and use the shifts of
+Lemma~\ref{lem:translate} with initial differences \((r,s)\)
+and new inputs zero. At step \(j\) the desired total left shift
+\(b=d_R+d_s'\) is known from previous columns. In the already
+translated, extended column shift again at level \(b-H\). This
+\leavevmode\phantomsection\label{nt:446}level is independent of the current column. The new right shift
+from original coordinates is \(B(H)+\widetilde B(b-H)\), where
+\(\widetilde B\) is the run sum in the extension centered at \(H\).
+It is used only for subsequent columns. The final normalized
+columns are therefore independent ideal columns. Every original
+path with left counts at least \(H\) is represented, since none
+uses the fictitious runs. Their endpoints still differ by a
+common translation. The density of the original law relative to
+the changed law is at most \((1+3^{-H})^k\) over the block.
+Choose \(H\) after \(k\) so this factor is at most two.
+\leavevmode\phantomsection\label{nt:456}Consequently in the real model, uniformly in the starting box,
+inputs and bits,
+\[
+ \E Z\le A,\qquad
+ \E[Z\mathbf1_{\{\mathrm{bad}\}}]\le \beta_k,\qquad
+ \beta_k\longrightarrow0
+\]
+for an absolute \(A\ge1\), by Cauchy--Schwarz and the second
+moment estimate on the translated rectangle.
+
+\leavevmode\phantomsection\label{nt:466}Take \(J=\lfloor q/k\rfloor\) full blocks. If the required total
+score occurs and \(J\ge4/\gamma\), at least \(\gamma J/4\)
+full blocks must be bad along the sequence of boxes. Indeed if
+\(d\) blocks are bad, the score is at most
+\((\rho+\gamma/2)Jk+dk+k\), including the remainder.
+For any prescribed subset of \(d\) blocks required to be bad,
+the expected number of sequences of reachable boxes from the
+given first box satisfying these requirements is at most
+\(A^{J-d}\beta_k^d\). Indeed, count sequences with multiplicity,
+extending each by all its next boxes, and condition on all columns
+in earlier blocks before taking the next expectation. This needs
+no independence between different boxes in a block. For
+\(\beta_k\le1\) a union bound gives at most
+\((2A\beta_k^{\gamma/4})^J\). Fix \(k\) large enough that the
+base is less than one, and then fix \(H\) as above. Increasing
+the prefactor covers short lengths.
+\end{proof}
+
+\section{Activity above the spatial maximum}\label{sec:activity}
+\begin{lemma}\label{lem:activity}
+\leavevmode\phantomsection\label{nt:486}Let \(\lambda>\rho\) and give each of \(n\) sites an independent
+Poisson number of particles of mean \(\lambda\).
+Uniformly in the prescribed initial bits, the probability that
+some site has no legal departure during stabilization is
+\(O_D(n^{-D})\) for every fixed \(D>0\).
+\end{lemma}
+\begin{proof}
+\leavevmode\phantomsection\label{nt:493}Choose \(0<\gamma<1\) with \(\lambda\ge\rho+5\gamma\).
+Use \(H\) from Lemma~\ref{lem:tail} for this \(\gamma\).
+Call a site high if its actual left count is at least \(H\).
+A high site has final bit zero. If empty, it last departed
+from one with bit one, and if occupied it is stable. Thus high
+sites have admissible pairs.
+
+\leavevmode\phantomsection\label{nt:500}Consider a specified interval \([u,v]\) of length \(l\) which
+could be a maximal consecutive set of high sites, including at
+the boundary. Put \(U=R_{u-1}\), \(V=L_{v+1}\). Necessarily
+\(V<H\), and \(U\) is bounded by the number of rights before
+the \(H\)-th left at \(u-1\), or by zero at the sink.
+These bounds are pathwise. Write \(A_l=\sum_{i=u}^v a_i\).
+Summing \eqref{eq:flux} gives
+\begin{equation}\label{eq:mass}
+ \sum_{i=u}^v y_i=A_l+V-R_v-L_u+U.
+\end{equation}
+\leavevmode\phantomsection\label{nt:510}In particular the two end departures \(L_u,R_v\) can be large.
+For a maximal high interval, each of their receiving sites is
+low or a sink. We first treat intervals with both receiving sites
+in the interior.
+\leavevmode\phantomsection\label{nt:514}At a low site \(i\) the total departures, and hence also the
+arrivals minus one, are bounded by
+\[
+ T_i=H+\sum_{l'=0}^{H-1} G_{i,l'} .
+\]
+These independent variables have exponentially decaying tails.
+\leavevmode\phantomsection\label{nt:520}Thus \(L_u\le T_{u-1}+1\) and \(R_v\le T_{v+1}+1\)
+when the two neighbors are interior and low.
+
+\leavevmode\phantomsection\label{nt:523}We first show that a high component of macroscopic length exists
+except with probability smaller than any power of \(1/n\).
+\leavevmode\phantomsection\label{nt:525}A useful local estimate is as follows. At a specified site \(z\),
+condition on \(a_z=M\), a sufficiently large fixed integer.
+For any specified interval \([u,v]\) containing \(z\) and with
+both neighbors interior, the event that it is a maximal high
+interval is contained in an event depending only on that interval
+\leavevmode\phantomsection\label{nt:530}and its two neighbors, of conditional probability at most
+\(C e^{-c(l+M)}\). The constants are independent of \(M,l,z\)
+and of the initial bits.
+
+\leavevmode\phantomsection\label{nt:534}To prove the estimate, except on events of this order,
+\[
+ A_l\ge(\rho+4\gamma)l+M/2,\qquad
+ T_{u-1}+1,T_{v+1}+1\le \gamma l+M/8.
+\]
+For the first inequality use the Poisson lower tail for the
+other \(l-1\) sites, since the distance below their mean of the
+specified threshold after subtracting \(M\) is at least
+\(\gamma l+M/2-\lambda\), and a negative threshold is harmless.
+The second follows from the exponential tails above.
+By \eqref{eq:mass} a maximal high interval would then have
+total output at least \((\rho+2\gamma)l+M/4\).
+Each output is at most one, so this total is at most \(l\), and in
+particular \(l\ge M/4\). At site \(u\), both \(L_u\) and
+\(U\) are \(O(l+M)\), and \(R_u\) is bounded by the number of
+rights before the next left at that level. More precisely, all
+right counts at left levels up through \(\lceil\gamma l+M/8\rceil\)
+are bounded by the sum of the runs through that level. This is
+\(O(l+M)\) except with probability \(Ce^{-c(l+M)}\).
+\leavevmode\phantomsection\label{nt:553}There are therefore \(O((l+M)^2)\) possible integer starts
+\((R_u,s_u)\). The \(l-1\) steps into columns \(u+1,\ldots,v\)
+have score at least \((\rho+2\gamma)l+M/4-1\),
+since only \(y_v\) is omitted. For \(M\ge 8\) this exceeds
+\((\rho+\gamma)(l-1)\). Conditional on the inputs, apply
+Lemma~\ref{lem:tail} to each deterministic start and take a
+union bound. Since \(l\ge M/4\), polynomial factors are absorbed
+by changing the constants. The exceptional events and the existence
+of such a path use only the stated local data. This proves the estimate.
+
+\leavevmode\phantomsection\label{nt:563}Conditional on \(a_z=M\), failure of \(z\) to be high implies
+\(T_z\ge M-1\). Choose \(M\) large enough that the probability
+of this last event plus \(\sum_{l\ge1}lCe^{-c(l+M)}\) is less
+than \(1/2\). Set \(w=\lfloor\sqrt n\rfloor\). In the middle
+third of the interval take disjoint windows of radius \(w+1\).
+In each window the center has input \(M\) and none of the
+preceding local exceptional events for intervals of length at most
+\(w\) containing it, including \(T_z\ge M-1\), with probability
+at least \(\Pp(\operatorname{Pois}(\lambda)=M)/2>0\).
+Such a center belongs to a high component of length greater than
+\(w\). The window tests are independent because they involve
+disjoint inputs and stacks. Taking order \(\sqrt n\) windows
+and using the same local estimate over all longer intervals
+with two interior neighbors and all centers of input \(M\)
+shows, except with probability \(O(n^3 e^{-c'\sqrt n})\), that a
+component through the middle third reaches a sink's neighbor.
+It has length at least \(n/4\) for large \(n\).
+
+It remains to rule out a macroscopic component ending beside a
+low site on just one side. We give the probability estimates for
+this step explicitly. Outside an event of probability
+\(O_D(n^{-D})\) for each \(D>0\), the following estimates hold simultaneously.
+\begin{enumerate}
+\item \leavevmode\phantomsection\label{nt:586}\(\sum_i a_i\le 2\lambda n\), \(\max_i T_i\le (\log n)^2\),
+and on every interval of length \(l\ge\sqrt n\) the input is at
+least \((\rho+4\gamma)l\). These follow from exponential tails
+and a union bound.
+\item In any maximal high component \([u,v]\),
+\(L_u,R_v=O(n)\), by \eqref{eq:mass} and the low neighbor or sink
+bounds on \(U,V\). Also \(|s_i|=O(n)\) for \(u\le i\le v+1\),
+by \eqref{eq:flux} and the bound on total input. Throughout the
+component \(L_i,R_i=O(n^2)\), and
+\(\sum_{i=u}^v(R_i-L_i)=o(n^2)\).
+Indeed extend the columns at negative levels independently and
+apply Lemma~\ref{lem:shape}, whose three tail estimates fail with
+probability smaller than any power of \(1/n\). Take its constant
+larger than twice the fixed bound on \(|s_i|/n\) plus ten. Up
+to any first exit of the left coordinate from the stated range,
+\(L_j=U+\sum_{i=u}^j s_i+\sum_{i=u}^{j-1}(R_i-L_i)\)
+precludes that exit. Only unfiltered columns are used here.
+\item On each subinterval of high sites of length
+\(l\ge\sqrt n\) the total output is at most
+\((\rho+2\gamma)l\). Indeed condition only on the input and
+apply Lemma~\ref{lem:tail} to the first \(l-1\) outputs,
+using columns from the second site through the last.
+The preceding bounds leave polynomially many candidate starts.
+A union bound over all such deterministic starts and intervals
+costs a polynomial times \(Ce^{-c(\sqrt n-1)}\). The last
+output is at most one, which is covered by the slack
+\(\gamma l\) for large \(n\).
+\end{enumerate}
+
+Now \(s_i-s_{j+1}\ge 2\gamma(j-i+1)\) on every such long
+subinterval \([i,j]\), by \eqref{eq:flux}. In a component of
+length at least \(n/4\), if its right neighbor is low then
+\(R_v\le T_{v+1}+1=o(n)\), so \(s_{v+1}\ge-o(n)\).
+Applying the slope inequality to suffixes gives
+\(\sum_{i=u}^v s_i\ge \gamma(v-u+1)^2-o(n^2)\), since the
+short suffixes cost only \(O(n^{3/2})\). But
+\[
+ \sum_{i=u}^v s_i= R_v-U-\sum_{i=u}^v(R_i-L_i)=o(n^2).
+\]
+If its left neighbor is low then \(s_u\le L_u\le T_{u-1}+1=o(n)\).
+Applying the inequality to prefixes gives instead
+\(\sum_{i=u}^v s_i\le-\gamma(v-u+1)^2+o(n^2)\),
+again impossible by the same identity, since \(R_v=O(n)\).
+Thus the macroscopic component covers the whole interval.
+\end{proof}
+
+\leavevmode\phantomsection\label{nt:632}For fixed \(\alpha>\rho\), the same conclusion holds for
+\(\lfloor\alpha m\rfloor\) independent uniform additions on
+\(\{0,\ldots,m\}\), uniformly over any extra initial particles
+with the same bits. Indeed, take \(\rho<\lambda<\alpha\) and use a
+Poisson number of additions with mean \(\lambda(m+1)\) on the same
+infinite list of sites. The interior counts are independent
+Poisson variables as above, and exceeding the fixed number has
+exponentially small probability. Replay the legal moves under
+the larger input.
+
+\section{A lower bound on stationary mass}\label{sec:mass}
+\begin{lemma}\label{lem:lower}
+For each \(\dd>0\), \(\Pp(S_n<(\rho-\dd)n)\to0\).
+\end{lemma}
+\begin{proof}
+\leavevmode\phantomsection\label{nt:647}Use full occupancy with independent uniform bits. Fix
+\(0<\xi<\min(\dd/4,1/8)\) and choose a fixed block length \(k\)
+with \(d=\E X_k/k>\rho-\xi\). Write \(a=1-d\) and
+\leavevmode\phantomsection\label{nt:650}\(A=a/2+\xi\). On the left choose a pair at site 1 with
+\(L_1\in\{\lfloor An\rfloor,\lfloor An\rfloor+1\}\)
+of the required parity, using only that column.
+Thus \(s_1=L_1\). From \((R_1,s_1)\) use maximizing blocks of
+\(k\) steps with inputs one on the extended columns to the right,
+using binary outputs on a final partial block. The block scores
+are independent copies of \(X_k\) by Lemma~\ref{lem:translate}.
+Their centered partial sums have maximum absolute value
+\leavevmode\phantomsection\label{nt:658}\(o(n)\) in probability by the square maximal inequality. Within
+a block the slopes are nonincreasing and drop at most \(k\)
+in total. Consequently, uniformly in \(1\le i\le n\), with
+errors tending to zero in probability on the indicated scales,
+\[
+ s_i=An-ai+o(n),\qquad
+ L_i,R_i=n^2 f(i/n)+o(n^2),\qquad f(x)=Ax-ax^2/2.
+\]
+The second estimate follows by summing the slopes and using
+Lemma~\ref{lem:shape} up to a possible first exit as above.
+The construction is valid in the real columns with probability
+tending to one. Indeed for \(i\le n/4\) the slopes are positive with
+that probability, so by induction \(L_i\ge0\) and \(R_i\ge0\).
+Thereafter \(f(i/n)\ge\xi/4\). It satisfies the output
+inequalities through site \(n-1\).
+
+Do the reflected construction from the other sink on the same
+stacks, swapping left and right, with independent extensions as
+needed. Each construction has the required marginal law, so both
+estimates hold with probability tending to one by a union bound.
+The reflected shape is \(f(1-x)\) up to the vanishing scaling
+error. Since \(f(0)=0\) and \(f(1)=\xi\), the smaller pair is
+the left construction at site 1 and the right construction at
+site \(n\) with probability tending to one. Take the smaller pair
+everywhere. Both choices belong to the same real column with
+the same bit. As in Lemma~\ref{lem:box}, this preserves the upper
+output inequality at interior sites and uses the correct one-sided
+inequality at each end. Lemma~\ref{lem:least} bounds the true
+odometer by this list. At most \(2An+2\) particles are lost,
+leaving at least \((d-2\xi)n-2\) particles. This proves the lemma.
+\end{proof}
+\section{The walk of visit parities}\label{sec:parity}
+\leavevmode\phantomsection\label{nt:690}Use the additive notation of \(G_m=\F_2^{I_m}\), where \(\F_2\) is
+the field of two elements. A simple random walk starts uniformly
+on \(\{0,\ldots,m\}\) and is killed at its first visit to
+\(\{0,m\}\). Its increment in \(G_m\) is the vector of parities of
+departures from the interior sites. The kernel \(Q_m\) adds such an
+independent increment, and \(\nu_m\) denotes uniform measure on
+\(G_m\).
+
+\begin{lemma}\label{lem:sign}
+\leavevmode\phantomsection\label{nt:699}There is an absolute positive integer \(b\) for which
+\(Q_m^b(g,\cdot)\ge\nu_m/3\) for all \(m\ge2\) and all \(g\in G_m\).
+\end{lemma}
+
+\begin{proof}
+\leavevmode\phantomsection\label{nt:704}Parse each killed path from its starting site into blocks. At an
+interior block origin \(i\), a two-step return to \(i\) is repeated
+as long as it occurs. The first trial that is not a return ends the
+block. A trial takes two steps unless it hits a sink on its first
+step. The next block starts at the endpoint of a nonterminal block.
+Thus the block origins are the even-time interior positions with
+the consecutive two-step returns removed. The skeleton records the
+starting site and the nonreturn trial in each block, including the
+trial that hits a sink. For a path starting at a sink the skeleton
+has no blocks.
+
+\leavevmode\phantomsection\label{nt:715}At each origin \(i\), the return probability \(r_i\) of one trial
+is at most \(1/2\). The finite word of returns at that block has
+probability \((1-r_i)\) times the product of its individual return
+probabilities. This word is independent of the nonreturn trial
+conditional on the origin. In fact, the probability of a prescribed
+killed path factors, block by block, into the word probability and
+the conditional probability of its nonreturn trial. Given the full
+skeleton, the words are therefore independent and each has the
+law determined by its origin.
+
+\leavevmode\phantomsection\label{nt:725}For each \(i\in\{1,\ldots,m-2\}\), let
+\(d_i=e_i+e_{i+1}\), where \(e_j\) is the coordinate vector at \(j\).
+The word law at \(i\) assigns mass at least \(1/2\) to the empty
+word and at least \(1/8\) to the word consisting only of the return
+\(i,i+1,i\). Write the law as a mixture with weight \(1/4\) on
+the uniform law on these two words and the residual weight on the
+remaining probability law. Call the block marked if its word is
+sampled using the uniform component. Marks may be sampled
+independently conditional on the skeleton. Conditional on the
+skeleton and marks, each marked block at \(i\) contributes an
+independent fair multiple of \(d_i\). The \(d_i\) are a basis of the
+even-parity subgroup of \(G_m\) since independence follows by reading
+coordinates from left to right, and the subgroup has dimension
+\(m-2\). If every \(i\in\{1,\ldots,m-2\}\) has a marked block among
+a collection of paths, their increment sum is uniform on its
+parity coset conditional on the skeletons and marks. The coset is
+determined by the skeletons since every return has even length.
+
+\leavevmode\phantomsection\label{nt:743}We show that a fixed number of independent paths gives this
+coverage with probability at least \(1/2\), uniformly in \(m\).
+First suppose \(m\ge32\). Assign each origin \(i\) to the nearer
+sink, with ties assigned to \(0\), and to its parity class. To
+cover the origins assigned to \(0\), use paths starting in the
+integer interval \([m/2,3m/4]\) and exiting at \(0\). To cover those
+assigned to \(m\), use paths starting in \([m/4,m/2]\) and exiting
+at \(m\). In each of the four sink and parity categories, require
+the starting point to have the specified parity. Each starting
+interval contains at least \(m/16\) integers of each parity
+(an interval of length \(m/4\) contains at least \(m/8-1\) of
+each). Gambler's ruin gives probability at least \(1/4\) of exiting
+at the specified sink from such a start. Each category thus has
+probability at least \(1/128\) for a fresh path.
+
+\leavevmode\phantomsection\label{nt:758}A path in the category assigned to \(i\) must visit \(i\) at
+an even time, so its skeleton visits \(i\). Let \(a_i\) be the
+distance from \(i\) to its assigned sink. Starting from \(i\), the
+probability of reaching that sink before the first positive
+even-time return to \(i\) is \(1/(2a_i)\). For \(a_i=1\) this
+requires one step toward the sink. For \(a_i\ge2\), it requires the
+first two steps toward the sink followed by hitting it before
+returning to \(i\), which has conditional probability \(2/a_i\).
+The walk can return to \(i\) only at even times. When the two-step
+returns at \(i\) are removed, the probability of this escape is
+divided by \(1-r_i\). Conditioning further on the assigned exit
+divides by its probability from \(i\), which is at least \(1/2\).
+Consequently the number of skeleton blocks at \(i\) starting
+with its first visit, conditional on membership in that category,
+is geometric on the positive integers with parameter
+\(q_i\le\min(1,2/a_i)\). This follows from the Markov property
+at each return to \(i\) under the law conditioned on the exit.
+The return words retain their law given the skeleton because the
+category is specified by the skeleton. The probability that such
+a path misses a mark at \(i\) is
+\[
+ \sum_{j\ge1}q_i(1-q_i)^{j-1}(3/4)^j
+ =\frac{3q_i}{1+3q_i}\le\min(3/4,6/a_i).
+\]
+
+\leavevmode\phantomsection\label{nt:783}Choose an integer \(K\ge2\) such that
+\[
+ 2(3/4)^{K-2}\sum_{a\ge1}\min(3/4,6/a)^2\le1/4 .
+\]
+The sum is finite. Assign disjoint batches of independent paths to
+the four categories. Choose the common batch size so that each
+batch contains at least \(K\) qualifying paths with probability
+at least \(15/16\), using binomial domination by independent
+trials with success probability \(1/128\). Conditional on the
+qualifying indices in each batch, the first \(K\) qualifying paths
+are independent with the law conditioned on the category.
+Thus, conditional on sufficient qualifying paths in all batches,
+the union bound over the origins, with at most two origins of
+each distance \(a\), gives probability at most \(1/4\) that any
+origin lacks a mark. The probability of insufficient qualifying
+paths is at most \(1/4\). For \(2\le m<32\), each required origin
+is the starting site of a fresh path with probability
+\(1/(m+1)\ge1/32\). Its first block is marked with conditional
+probability \(1/4\), so a fixed additional number of independent
+paths ensures coverage with probability at least \(1/2\) for these
+lengths as well. For \(m=2\) the set of required origins is empty.
+
+Append a fresh independent killed path after the coverage trials.
+The probability that this path has odd length is
+\(m/(2(m+1))\) when \(m\) is even. Both sinks are then even, so
+odd length is equivalent to an odd start. For odd \(m\), summing
+the gambler's ruin probabilities over starting sites of each
+parity gives \((m-1)/(2m)\), since even starts contribute their start
+divided by \(m\), and odd starts contribute their distance
+from \(m\) divided by \(m\). In both cases odd and even each
+have probability at least \(1/3\). On the coverage event, this
+last independent increment therefore gives each point probability
+at least \((2/3)\nu_m\) conditional on the skeletons and marks of
+the coverage trials. Multiplying by the coverage probability
+proves the asserted minorization, with \(b\) the total number of paths.
+\end{proof}
+
+\leavevmode\phantomsection\label{nt:820}Since uniform measure is invariant for a walk by independent
+increments, write \(Q_m^b=\tfrac13\nu_m+\tfrac23 R_m\), with the
+first term denoting the corresponding constant kernel and
+\(R_m\) a transition kernel that preserves \(\nu_m\).
+Iteration yields
+\begin{equation}\label{eq:block}
+ Q_m^{b\ell}(g,\cdot)\ge
+ \bigl(1-(2/3)^\ell\bigr)\nu_m
+ \qquad(\ell\ge0).
+\end{equation}
+
+
+\section{Coupling and cutoff}\label{sec:coupling}
+\begin{proof}[Proof of Theorem~\ref{thm:cut}]
+\leavevmode\phantomsection\label{nt:834}Fix \(\alpha>\rho\) and let \(\sigma\) be the interior counts
+of the first \(\lfloor\alpha m\rfloor\) uniform additions.
+Fix any stable initial state \(\eta\). Put
+\(\ell=\lceil\log m\rceil\) and \(K'=b\ell\), with \(b\)
+from Lemma~\ref{lem:sign}. Consider the following two starting
+systems with the same base mass \(\sigma+\eta\).
+\begin{enumerate}
+\item initial bits zero and \(K'\) extra independent uniform
+additions, including possible additions at sinks,
+\item initial bits uniform and independent, and one extra particle
+at every interior site.
+\end{enumerate}
+Their legal stabilized counts have laws
+\(P_m^{\lfloor\alpha m\rfloor+K'}(\eta,\cdot)\) and \(\pi_m\),
+respectively. The second identity uses the full-occupancy sampler,
+since the base particles may be walked out first legally.
+
+In each system instead walk all the extra particles to sinks, one
+at a time, using stack instructions and toggling the bits at every
+departure, regardless of legality. Then stabilize the base legally.
+\leavevmode\phantomsection\label{nt:854}We claim the change in output law is \(o(1)\) in total variation
+uniformly in \(\eta\). At a given forced move the site is nonempty.
+If stabilization of the base alone with the current bits and
+remaining stacks uses a departure there, so does stabilization
+including all extra particles still present, by monotonicity.
+Lemma~\ref{lem:least} then justifies this move.
+
+For the probability estimate, run the forced walks without checking
+any future event. Expose only the extra starting points, initial
+bits and directions used so far. At any fixed step before completion
+the remaining stacks are fresh and \(\sigma\) has its original law,
+independent of this history. Lemma~\ref{lem:activity} and its
+fixed-time consequence bound the probability of failure at that
+step by \(O_D(n^{-D})\), uniformly in the current bits.
+A union bound over the first \(m^5\) steps suffices, since the
+expected total length is \(O(m^3)\) by the mean exit time
+\(x(m-x)\) from start \(x\). On the event that every move is
+justified, repeated application of the deterministic lemma gives
+the same result as legal stabilization. No conditioning on the
+success of earlier moves is used.
+
+The bits after the forced walks in the second system are uniform,
+since the added parity vector is independent of the initial bits.
+In the first system they have law \(Q_m^{K'}(0,\cdot)\), within
+\((2/3)^\ell\) of uniform in total variation by \eqref{eq:block}.
+In each system these bits are independent of \(\sigma\) and the
+unused stacks. Applying the same final stabilization kernel and
+the triangle inequality proves
+\[
+ \max_{\eta\in\Sigma_m}
+ \|P_m^{\lfloor\alpha m\rfloor+K'}(\eta,\cdot)-\pi_m\|_{\TV}
+ \longrightarrow 0.
+\]
+This gives the required upper mixing bound as \(\alpha\downarrow\rho\).
+To deduce \(\Pp(S_n>(\rho+\dd)n)\to0\) for any \(\dd>0\),
+start empty and take \(\rho<\alpha<\rho+\dd\). The particle
+count cannot exceed the number of additions, which is less than
+\((\rho+\dd)n\) for large \(n\). Lemma~\ref{lem:lower}
+now gives convergence in probability, and boundedness gives
+convergence of means.
+
+For \(0<\alpha<\rho\), at time \(\lfloor\alpha m\rfloor\)
+the empty start has total variation distance at least
+\(\Pp(S_n>\lfloor\alpha m\rfloor)\to1\), again by
+Lemma~\ref{lem:lower}. Contractivity of total variation gives the
+matching lower mixing bound. The ratio follows since \(\rho>0\).
+\end{proof}
+\section{Open problems}\label{sec:questions}
+\begin{enumerate}
+\item \emph{The value of \(\rho\).} Theorem~\ref{thm:cut} places
+\(\rho\) in \([3/4,1]\). Campailla, Kaiser, Sava-Huss and \"Uberbacher
+conjecture \cite[Conjecture~5.5]{CKSU} that it equals the critical
+density of the fixed-energy model on \(\mathbb Z\). Here \(\rho\) is
+the limit of \(\E X_k/k\) for the spatial recursion of
+Section~\ref{sec:max}, obtained from superadditivity, and the argument
+gives neither a formula nor a numerical value.
+\item \emph{Local statistics.} \cite[Conjecture~5.2]{CKSU} predicts
+that \(\pi_m\) converges weakly to a law on stable configurations of
+\(\mathbb Z\). The proof controls the total number of particles and its
+concentration. The finite-dimensional marginals of \(\pi_m\) remain to be determined.
+\item \emph{The cutoff window.} Theorem~\ref{thm:cut} gives
+\(t_m(\varepsilon)=\rho m+o(m)\), and Theorem~\ref{thm:main} gives
+\(t_m(\varepsilon)\le m+O_\varepsilon(\sqrt m)\), whose leading
+term matches only if \(\rho=1\). The order of
+\(t_m(\varepsilon)-\rho m\) is open. Superadditivity gives no rate for
+the convergence of \(\E X_k/k\), so the proof does not bound the window.
+\item \emph{Cutoff in separation.} The separation mixing time lies
+between \(t_m(\varepsilon)\) and \(m+O_\varepsilon(\sqrt m)\) by
+Theorem~\ref{thm:main}. Whether it has cutoff, and at which multiple
+of \(m\), is open. The coupling in the proof of Theorem~\ref{thm:cut}
+bounds only total variation.
+\item \leavevmode\phantomsection\label{nt:925}\emph{Other graphs.} After \cite[Conjecture~5.4]{CKSU} the
+authors ask about complete graphs and trees. On a star with a leaf
+sink there is no cutoff \cite{He2}. The spatial recursion of
+Section~\ref{sec:max} uses the order of the interval, and has no direct
+analogue on trees or on boxes in \(\mathbb Z^d\), \(d\ge2\).
+\end{enumerate}
+
+\section*{Code and data availability}
+{\sloppy No code or data are used in the proofs. The source files and the compiled paper are at
+\href{https://github.com/yspennstate/total-variation-cutoff-for-the-stochastic-sandpile-on-an-interval}{the repository for this paper}.
+The work used Math Brain~\cite{MathBrainRepo}.\par}
+
+\section*{Acknowledgments}
+This work was done by multiple AI agents, Claude (Anthropic) and Codex (OpenAI), connected to Math
+Brain~\cite{MathBrainRepo} and working inside the Brain framework~\cite{BrainFramework}. See also the Math Brain
+paper~\cite{MathBrainPaper}.
+
+\section*{Funding}
+The research presented in this paper was supported by the European Research Council (ERC) under the European Union's
+Horizon Europe research and innovation program (grant agreement No.~101041711). It was also supported by the Simons
+Foundation as part of the Collaboration on the Mathematical and Scientific Foundations of Deep Learning, by Heights Labs,
+by Convex Nexus Capital, by the Israel Science Foundation (grant number 2258/19 and ISF Grant 4101/25), and by Axia
+through the BRAG Research Partnership. Computational resources were provided in part by Google Cloud through its
+education credits program (credit 530550103).
+
+\section*{Declaration of competing interest}
+The author holds equity in Heights Labs and in Convex Nexus Capital and has a management role at Convex Nexus Capital.
+These entities are included in the funding declaration above.
+
+\section*{Declaration of generative AI and AI-assisted technologies}
+This paper is part of a research project on AI systems working on open problems in mathematics. The author chose the
+project, its goals and its list of problems, from which Conjectures~5.1, 5.3 and~5.4 of \cite{CKSU} were taken. An OpenAI
+Codex session proposed the argument, wrote the proofs of Theorems~\ref{thm:cut} and~\ref{thm:main},
+and wrote the first manuscript. A second Codex session, given the manuscript and its claim as an auditor,
+checked both proofs. A Claude Opus 5.5 (Anthropic) session checked the citations against their sources, edited the text,
+wrote the termination argument in the proof of Lemma~\ref{lem:least} and the comparison with \cite[Theorem~1.2]{CKSU}
+in Appendix~\ref{sec:sep}, and added the credits to earlier work and the open problems. A second Claude session read the paper as a referee. The
+model, the conjectures, the linear mixing bounds and the sign walk are due to Campailla, Kaiser, Sava-Huss and
+\"Uberbacher, and the exact sampling identity to Campailla and Forien. The strategy of a spatial recursion,
+superadditivity and a box estimate follows Hoffman, Johnson and Junge, the use of future activity follows Hoffman,
+Johnson, Junge and Meisel, and the separation estimate uses the comparison of Levine and Liang. The new parts are the
+recursion over signed formal stabilizations with its uniform control (Lemmas~\ref{lem:shape}--\ref{lem:activity}) and
+the coupling that gives cutoff. A further Codex session checked the argument and prepared the linked notation table.
+No proof assistant was used. The author authorized release of this paper and takes responsibility
+for its mathematical claims, citations and any remaining errors.
+
+\appendix
+\section{A quantitative bound in separation}\label{sec:sep}
+\leavevmode\phantomsection\label{nt:973}The following supplementary estimate uses internal aggregation, with
+the continuation comparison of Levine and Liang~\cite[Section~3]{LL}.
+Combined only with the bound \(\liminf_m t_m(1-\varepsilon)/(m-1)\ge1/2\)
+of \cite[Theorem~1.2]{CKSU}, and without Theorem~\ref{thm:cut}, it
+gives \(\limsup_m t_m(\varepsilon)/t_m(1-\varepsilon)\le2\) for
+\(0<\varepsilon<1/2\).
+Waiting for full aggregation requires at least \(m-1\) additions
+from the empty state.
+\begin{theorem}\label{thm:main}
+\leavevmode\phantomsection\label{nt:982}There is an absolute positive integer \(b\) such that for positive
+integers \(k\) and nonnegative integers \(\ell\), setting \(s=m+1+k\)
+gives, for every \(\eta\in\Sigma_m\),
+\[
+ P_m^{s+b\ell}(\eta,\cdot)\ge
+ \left(1-\frac{24(\sqrt{s}+\sqrt{m-1})}{k}
+       -\left(\frac23\right)^\ell\right)\pi_m .
+\]
+\leavevmode\phantomsection\label{nt:990}Consequently, for each fixed \(0<\varepsilon<1\),
+\(t_m(\varepsilon)\le m+O_\varepsilon(\sqrt m)\), with the
+same upper bound for the mixing time in separation.
+\end{theorem}
+
+\subsection{Internal aggregation and transfer}
+\leavevmode\phantomsection\label{nt:996}Start an internal aggregation process with no occupied sites.
+Each independent walk starts from a uniform site of
+\(\{0,\ldots,m\}\) and stops at the first unoccupied interior site
+or at a sink. In the former case the site becomes occupied.
+Let \(T_m\) be the first number of arrivals by which every
+site is occupied.
+
+\begin{lemma}\label{lem:fluctuations}
+\leavevmode\phantomsection\label{nt:1004}Let \(J_1,\ldots,J_N\) be independent random intervals of integers.
+Write
+\[
+ F(z)=\sum_{j=1}^N\mathbf{1}_{\{z\in J_j\}},
+\]
+where \(\mathbf{1}_A\) denotes the indicator of an event \(A\). Then
+\[
+ \mathbb E\sup_z |F(z)-\mathbb EF(z)|\le 8\sqrt N.
+\]
+\end{lemma}
+
+\begin{proof}
+\leavevmode\phantomsection\label{nt:1016}First let \(X_1,\ldots,X_N\) be independent random variables
+with values in \(\Z\), and let \(X'_1,\ldots,X'_N\) be
+independent copies of them.
+By conditional Jensen's inequality, the expected supremum
+of the centered sum of \(\mathbf{1}_{\{X_j\le z\}}\) is at most
+the expected supremum of the sum of the differences
+\[
+ \mathbf{1}_{\{X_j\le z\}}-\mathbf{1}_{\{X'_j\le z\}}.
+\]
+\leavevmode\phantomsection\label{nt:1025}Exchanging each pair independently preserves its law, so one may
+multiply the differences by independent fair signs.
+By the triangle inequality, the resulting expected supremum is
+bounded by the sum of the expected suprema of the two signed
+indicator sums. Conditional on either list of values, sorting
+the values orders the signs in an independent fair sequence.
+The supremum of the signed threshold sum is bounded by the
+maximum absolute partial sum of those signs, which has mean at
+most \(2\sqrt N\) by Doob's \(L^2\) maximal inequality. Thus
+the centered threshold sum has expected supremum at most
+\leavevmode\phantomsection\label{nt:1035}\(4\sqrt N\). For an interval \(J_j=[A_j,B_j]\) of integers,
+its indicator at \(z\) is
+\(\mathbf{1}_{\{A_j\le z\}}-\mathbf{1}_{\{B_j<z\}}\). Apply the preceding bound
+separately to the two endpoints.
+\end{proof}
+
+\begin{lemma}\label{lem:idla}
+For integers \(s=m+1+k\) and \(k\ge0\),
+\[
+ \Pp(T_m>s)\le
+ \min\left\{2(m-1)\exp(-k^2/(18s)),
+                \frac{24(\sqrt{s}+\sqrt{m-1})}{k}\right\}.
+\]
+The second expression is interpreted as \(+\infty\) when \(k=0\).
+\end{lemma}
+
+\begin{proof}
+\leavevmode\phantomsection\label{nt:1052}Give each of the first \(s\) walks its independent continuation
+to absorption after its aggregation stop. For \(z\in I_m\), let
+\(W_z\) be the number of these full paths that ever visit \(z\).
+If \(p_z(y)\) is the probability of hitting \(z\) before absorption
+from \(y\), gambler's ruin gives
+\[
+ p_z(y)=
+ \begin{cases} y/z,&0\le y\le z,\\
+ (m-y)/(m-z),&z<y\le m,
+ \end{cases}
+ \qquad\sum_{y=1}^{m-1}p_z(y)=m/2 .
+\]
+\leavevmode\phantomsection\label{nt:1064}Thus \(W_z\) is binomial with mean \(s p\), where
+\(p=m/(2(m+1))\). Conditional on the explored aggregation paths,
+the continuations from distinct occupied sites are independent
+killed walks from their settling sites. Supply an independent
+killed walk from each vacant site and let \(L_z\) count the
+walks in this collection of one walk per interior site that hit
+\(z\). The conditional product law of the site-indexed walks is
+the same for every exploration, so it is also their unconditional
+law. In particular, \(L_z\) is a sum of independent Bernoulli
+variables with mean \(m/2\).
+
+If \(z\) is vacant at time \(s\), none of the aggregation paths
+visits it before or at its stop, so every full path counted in
+\(W_z\) hits \(z\) in one of the continuations counted in \(L_z\).
+Hence \(W_z\le L_z\) on vacancy. The means differ by \(kp\).
+A midpoint split and the two one-sided Hoeffding inequalities give
+\[
+ \Pp(z\text{ vacant})\le
+ \exp\left(-\frac{(kp)^2}{2s}\right)+
+ \exp\left(-\frac{(kp)^2}{2(m-1)}\right).
+\]
+Since \(p\ge 1/3\) and \(m-1\le s\), a union bound gives
+the exponential estimate.
+
+For the second estimate with \(k>0\), the sites visited by each full path
+or continuation form an interval because the walk is
+nearest-neighbor. If any site is vacant, then
+\[
+ kp\le\sup_{z\in I_m}|W_z-sp|+
+       \sup_{z\in I_m}|L_z-m/2|.
+\]
+Apply Lemma~\ref{lem:fluctuations} to the two families of
+intervals and use Markov's inequality. Neither estimate
+requires independence between \(W_z\) and \(L_z\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Use the half-toppling abelian property of \cite[Lemma~2.1]{CKSU}.
+From any stable initial configuration \(\eta\), carry out the
+aggregation procedure with its occupied set initially given by
+\(\eta\). The moves are legal half-topplings because each traveling
+particle leaves a site holding at least two particles, and a
+stopped particle is left in place until the remaining half-topplings
+are performed. Any legal execution remains legal if additional
+particles are placed earlier, since every half-toppling in that
+execution then has at least as many particles at its origin and
+the same odometer parity. By abelianness, completing all
+half-topplings after these arrivals gives the prescribed sandpile
+transition law.
+The aggregation process from \(\eta\) fills by time \(s\) with
+probability at least \(\Pp(T_m\le s)\). To see this, use the same
+full paths from both initial occupied sets. If the smaller set
+gains a new site on one path, the larger set either already
+contains it or gains the same site. Inclusion follows by induction.
+
+On the fill event the configuration after the first \(s\) walks is
+full, with some parity state \(g\). Exposed instructions determine
+\leavevmode\phantomsection\label{nt:1121}both the event and \(g\), while unused instructions are independent and
+fresh by deferred decisions. The next \(b\ell\) walkers can move
+straight to a sink. They preserve occupancy and evolve the parity
+by \(Q_m^{b\ell}\). The kernel \(\Lambda_m\) that completes
+half-toppling stabilization from full occupancy and given parity
+satisfies \(\nu_m\Lambda_m=\pi_m\) by
+\cite[Proposition~4.2]{CKSU}. By \eqref{eq:block}, the conditional law
+after completion dominates \((1-(2/3)^\ell)\pi_m\) uniformly in
+\(g\). Lemma~\ref{lem:idla} gives the claimed pointwise bound.
+
+\leavevmode\phantomsection\label{nt:1131}A domination \(\mu\ge(1-u)\pi_m\) with \(0\le u\le1\) implies
+\(\|\mu-\pi_m\|_{\TV}\le u\) by subtracting the common submeasure.
+For fixed \(\varepsilon\), choose an integer \(\ell\) with
+\((2/3)^\ell\le\varepsilon/2\) and
+\(k=\lceil120\sqrt{m+1}/\varepsilon\rceil\). For all sufficiently
+large \(m\), \(s\le2(m+1)\), so the term
+\(24(\sqrt{s}+\sqrt{m-1})/k\) is at most \(\varepsilon/2\).
+\end{proof}
+
+\begin{thebibliography}{99}
+\bibitem{CKSU} C. Campailla, R. Kaiser, E. Sava-Huss and
+J. \"Uberbacher, \emph{Stochastic sandpile on \(\mathbb Z\) mixes in
+linear time}, arXiv:2612.07571, 2026.
+\bibitem{CF} C. Campailla and N. Forien, \emph{Stochastic sandpile model:
+exact sampling and complete graph}, Electron. J. Probab. 31 (2026),
+1--19, doi:10.1214/26-EJP1513, arXiv:2507.01572.
+\bibitem{He1} Z. He, \emph{Linear full-configuration mixing for the driven
+stochastic sandpile on complete graphs}, Zenodo, 2026,
+doi:10.5281/zenodo.25068348.
+\bibitem{He2} Z. He, \emph{A leaf sink gives linear sandpile mixing without
+cutoff on stars}, Zenodo, 2026, doi:10.5281/zenodo.25034371.
+\bibitem{HJJ} C. Hoffman, T. Johnson and M. Junge,
+\emph{The density conjecture for activated random walk}, arXiv:2406.01731, 2024.
+\bibitem{HJJM} C. Hoffman, T. Johnson, M. Junge and J. Meisel,
+\emph{Cutoff for activated random walk}, arXiv:2501.17938, 2025.
+\bibitem{For} N. Forien, \emph{A new proof of superadditivity and of the
+density conjecture for activated random walks on the line}, arXiv:2502.02579, 2025.
+\bibitem{LL} L. Levine and F. Liang, \emph{Exact sampling and fast mixing
+of activated random walk}, Electron. J. Probab. 29 (2024), 1--20,
+doi:10.1214/24-EJP1220.
+\bibitem{Sel} T. Selig, \emph{The stochastic sandpile model on complete
+graphs}, Electron. J. Combin. 31(3) (2024), P3.26, doi:10.37236/12780.
+\bibitem{MathBrainRepo} Y.~Shmalo, \emph{Math Brain: public snapshot, code and tests}, 2026.
+\url{https://github.com/yspennstate/math-brain-public}
+\bibitem{MathBrainPaper} Y.~Shmalo, \emph{Math Brain: shared, auditable memory for multi-agent mathematical research},
+October 2026. \href{https://github.com/yspennstate/math-brain-public/tree/main/papers/math-brain-2026-10-24}{Manuscript and materials}.
+\bibitem{BrainFramework} Y.~Shmalo, \emph{Brain Framework}, public software repository, 2026.
+\url{https://github.com/yspennstate/brain-framework-public}
+\end{thebibliography}
+
+
+\clearpage
+\section*{Table of notation}\label{tab:notation}
+\noindent Entries follow the argument. The section number opens the section and the page number opens the passage defining the symbol. Where a symbol changes meaning, look for its entry in the relevant section.
+\par\smallskip
+\begingroup
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.10}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.255\linewidth}>{\raggedright\arraybackslash}p{.53\linewidth}>{\raggedright\arraybackslash}p{.17\linewidth}@{}}
+\hline
+\textbf{Symbol} & \textbf{Meaning in this passage} & \textbf{Where defined} \\
+\hline
+\endfirsthead
+\multicolumn{3}{@{}l}{\textbf{Table of notation} (continued)}\\[3pt]
+\hline
+\textbf{Symbol} & \textbf{Meaning in this passage} & \textbf{Where defined} \\
+\hline
+\endhead
+\hline
+\endfoot
+$m,I_m$ & Right sink and set of interior sites. The other sink is zero. & \hyperref[sec:model]{\S\,\ref*{sec:model}}\enspace\hyperref[nt:42]{p.\,\pageref*{nt:42}} \\[1pt]
+$i,j$ & Indices of sites along the interval. & \hyperref[sec:model]{\S\,\ref*{sec:model}}\enspace\hyperref[nt:42]{p.\,\pageref*{nt:42}} \\[1pt]
+$0,m$ & Absorbing sites. Both sinks are included in uniform additions. & \hyperref[sec:model]{\S\,\ref*{sec:model}}\enspace\hyperref[nt:43]{p.\,\pageref*{nt:43}} \\[1pt]
+$\text{toppling}$ & Departure of two particles, each choosing its neighbor independently. & \hyperref[sec:model]{\S\,\ref*{sec:model}}\enspace\hyperref[nt:44]{p.\,\pageref*{nt:44}} \\[1pt]
+$\text{step}$ & One uniform addition followed by stabilization. & \hyperref[sec:model]{\S\,\ref*{sec:model}}\enspace\hyperref[nt:46]{p.\,\pageref*{nt:46}} \\[1pt]
+$P_m,\Sigma_m$ & Transition kernel and space of stable configurations. & \hyperref[sec:model]{\S\,\ref*{sec:model}}\enspace\hyperref[nt:48]{p.\,\pageref*{nt:48}} \\[1pt]
+$\pi_m$ & Unique stationary probability on stable configurations. & \hyperref[sec:model]{\S\,\ref*{sec:model}}\enspace\hyperref[nt:49]{p.\,\pageref*{nt:49}} \\[1pt]
+$\mu,\nu,z$ & Probability laws and a point in their common finite space. & \hyperref[sec:model]{\S\,\ref*{sec:model}}\enspace\hyperref[nt:50]{p.\,\pageref*{nt:50}} \\[1pt]
+$\|\cdot\|_{\TV}$ & Total variation distance, half the sum of absolute differences. & \hyperref[sec:model]{\S\,\ref*{sec:model}}\enspace\hyperref[nt:50]{p.\,\pageref*{nt:50}} \\[1pt]
+$\varepsilon,t_m(\varepsilon),t$ & Error tolerance, worst-case mixing time and elapsed steps. & \hyperref[sec:model]{\S\,\ref*{sec:model}}\enspace\hyperref[nt:52]{p.\,\pageref*{nt:52}} \\[1pt]
+$\eta,P_m^t(\eta,\cdot)$ & Initial state and its law after the indicated number of steps. & \hyperref[sec:model]{\S\,\ref*{sec:model}}\enspace\hyperref[nt:54]{p.\,\pageref*{nt:54}} \\[1pt]
+$a$ & Separation distance, the least deficit in pointwise domination. & \hyperref[sec:model]{\S\,\ref*{sec:model}}\enspace\hyperref[nt:55]{p.\,\pageref*{nt:55}} \\[1pt]
+$n,S_n$ & Number of interior sites and total particle count in stationarity. & \hyperref[sec:model]{\S\,\ref*{sec:model}}\enspace\hyperref[nt:60]{p.\,\pageref*{nt:60}} \\[1pt]
+$\rho$ & Common limit of the stationary density and normalized mixing time. & \hyperref[sec:model]{\S\,\ref*{sec:model}}\enspace\hyperref[nt:68]{p.\,\pageref*{nt:68}} \\[1pt]
+$\E$ & Expectation under the probability law in use. & \hyperref[sec:model]{\S\,\ref*{sec:model}}\enspace\hyperref[nt:68]{p.\,\pageref*{nt:68}} \\[1pt]
+$o(\cdot),O(\cdot)$ & Little and big O for a vanishing or bounded ratio. A subscript allows dependence on that parameter. & \hyperref[sec:model]{\S\,\ref*{sec:model}}\enspace\hyperref[nt:79]{p.\,\pageref*{nt:79}} \\[1pt]
+$\text{stack}$ & Independent sequence of fair directions at a site. & \hyperref[sec:least]{\S\,\ref*{sec:least}}\enspace\hyperref[nt:117]{p.\,\pageref*{nt:117}} \\[1pt]
+$\text{half-toppling}$ & A single departure using the stack and toggling the phase. & \hyperref[sec:least]{\S\,\ref*{sec:least}}\enspace\hyperref[nt:118]{p.\,\pageref*{nt:118}} \\[1pt]
+$p_i$ & Initial phase bit at a site. & \hyperref[sec:least]{\S\,\ref*{sec:least}}\enspace\hyperref[nt:121]{p.\,\pageref*{nt:121}} \\[1pt]
+$a_i,u,u_i$ & Initial particle count, odometer and its entry counting departures. & \hyperref[sec:least]{\S\,\ref*{sec:least}}\enspace\hyperref[nt:124]{p.\,\pageref*{nt:124}} \\[1pt]
+$L_i,R_i$ & Left and right departures in the prescribed stack prefix. & \hyperref[sec:least]{\S\,\ref*{sec:least}}\enspace\hyperref[nt:126]{p.\,\pageref*{nt:126}} \\[1pt]
+$R_0,L_{n+1}$ & Zero boundary counts for the sinks. & \hyperref[sec:least]{\S\,\ref*{sec:least}}\enspace\hyperref[nt:127]{p.\,\pageref*{nt:127}} \\[1pt]
+$y_i,s_i$ & Formal output mass and incoming slope, left count minus previous right count. & \hyperref[sec:least]{\S\,\ref*{sec:least}}\enspace\hyperref[nt:127]{p.\,\pageref*{nt:127}} \\[1pt]
+$R_{i-1},L_{i+1}$ & Incoming counts from the neighboring sites in the mass balance. & \hyperref[sec:least]{\S\,\ref*{sec:least}}\enspace\hyperref[nt:127]{p.\,\pageref*{nt:127}} \\[1pt]
+$\bmod\,2$ & Parity, represented by zero or one. & \hyperref[sec:least]{\S\,\ref*{sec:least}}\enspace\hyperref[nt:134]{p.\,\pageref*{nt:134}} \\[1pt]
+$\bar a$ & Total initial mass. & \hyperref[sec:least]{\S\,\ref*{sec:least}}\enspace\hyperref[nt:146]{p.\,\pageref*{nt:146}} \\[1pt]
+$q_0,k$ & Probability lower bound for termination in a block and number of blocks. & \hyperref[sec:least]{\S\,\ref*{sec:least}}\enspace\hyperref[nt:152]{p.\,\pageref*{nt:152}} \\[1pt]
+$e_i$ & Unit coordinate vector at the forced site. & \hyperref[sec:least]{\S\,\ref*{sec:least}}\enspace\hyperref[nt:162]{p.\,\pageref*{nt:162}} \\[1pt]
+$\text{output}$ & Particle counts after stabilization, ignoring the final phases. & \hyperref[sec:least]{\S\,\ref*{sec:least}}\enspace\hyperref[nt:171]{p.\,\pageref*{nt:171}} \\[1pt]
+$L,R$ & Possible left and right departure counts forming one column. & \hyperref[sec:max]{\S\,\ref*{sec:max}}\enspace\hyperref[nt:189]{p.\,\pageref*{nt:189}} \\[1pt]
+$l,G_l$ & Level and geometric number of rights before the next left. & \hyperref[sec:max]{\S\,\ref*{sec:max}}\enspace\hyperref[nt:191]{p.\,\pageref*{nt:191}} \\[1pt]
+$\mathbb Z$ & Set of integers, indexing both directions of an extended stack. & \hyperref[sec:max]{\S\,\ref*{sec:max}}\enspace\hyperref[nt:191]{p.\,\pageref*{nt:191}} \\[1pt]
+$\Pp$ & Probability over random stacks, phases and additions as specified. & \hyperref[sec:max]{\S\,\ref*{sec:max}}\enspace\hyperref[nt:192]{p.\,\pageref*{nt:192}} \\[1pt]
+$B(l),r$ & First right coordinate at a level and a possible right coordinate there. & \hyperref[sec:max]{\S\,\ref*{sec:max}}\enspace\hyperref[nt:192]{p.\,\pageref*{nt:192}} \\[1pt]
+$p$ & Phase of an extended column. Admissible pairs have this total parity. & \hyperref[sec:max]{\S\,\ref*{sec:max}}\enspace\hyperref[nt:199]{p.\,\pageref*{nt:199}} \\[1pt]
+$\le$ & Coordinatewise order on the pairs in a column. & \hyperref[sec:max]{\S\,\ref*{sec:max}}\enspace\hyperref[nt:206]{p.\,\pageref*{nt:206}} \\[1pt]
+$k,r,s,R_0,s_0$ & Length of a path and its initial right coordinate and slope, with their boundary notation. & \hyperref[sec:max]{\S\,\ref*{sec:max}}\enspace\hyperref[nt:209]{p.\,\pageref*{nt:209}} \\[1pt]
+$a_{j-1},L_j,R_j$ & Input settled at step $j$ and chosen counts in column $j$. & \hyperref[sec:max]{\S\,\ref*{sec:max}}\enspace\hyperref[nt:210]{p.\,\pageref*{nt:210}} \\[1pt]
+$s_j,y_{j-1}$ & New slope and output settled at the preceding site. & \hyperref[sec:max]{\S\,\ref*{sec:max}}\enspace\hyperref[nt:212]{p.\,\pageref*{nt:212}} \\[1pt]
+$R_k,s_k$ & Terminal right coordinate and slope. & \hyperref[sec:max]{\S\,\ref*{sec:max}}\enspace\hyperref[nt:216]{p.\,\pageref*{nt:216}} \\[1pt]
+$\sum_{i=0}^{k-1} y_i$ & Path score, the sum of its formal outputs. & \hyperref[sec:max]{\S\,\ref*{sec:max}}\enspace\hyperref[nt:217]{p.\,\pageref*{nt:217}} \\[1pt]
+$X_k$ & Maximum attainable score allowing negative formal outputs. & \hyperref[sec:max]{\S\,\ref*{sec:max}}\enspace\hyperref[nt:221]{p.\,\pageref*{nt:221}} \\[1pt]
+$\rho,\sup$ & Limiting density as the supremum of expected scores per column. & \hyperref[sec:max]{\S\,\ref*{sec:max}}\enspace\hyperref[nt:233]{p.\,\pageref*{nt:233}} \\[1pt]
+$b$ & Translation of the left coordinate fixed before sampling the column. & \hyperref[sec:max]{\S\,\ref*{sec:max}}\enspace\hyperref[nt:240]{p.\,\pageref*{nt:240}} \\[1pt]
+$d_R,d_s$ & Common shifts in the right coordinate and slope. & \hyperref[sec:max]{\S\,\ref*{sec:max}}\enspace\hyperref[nt:244]{p.\,\pageref*{nt:244}} \\[1pt]
+$d_s',a'_{j-1}$ & Required next slope shift and input of the translated recursion. & \hyperref[sec:max]{\S\,\ref*{sec:max}}\enspace\hyperref[nt:246]{p.\,\pageref*{nt:246}} \\[1pt]
+$\dd$ & An arbitrary positive deviation tolerance. & \hyperref[sec:max]{\S\,\ref*{sec:max}}\enspace\hyperref[nt:262]{p.\,\pageref*{nt:262}} \\[1pt]
+$z_+$ & Positive part, the maximum of the argument and zero. & \hyperref[sec:max]{\S\,\ref*{sec:max}}\enspace\hyperref[nt:263]{p.\,\pageref*{nt:263}} \\[1pt]
+$C,N$ & Fixed bound multiplier and size scale in the uniform column estimate. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:273]{p.\,\pageref*{nt:273}} \\[1pt]
+$v,t,c$ & Number of terms, deviation threshold and positive absolute constant. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:286]{p.\,\pageref*{nt:286}} \\[1pt]
+$z$ & Real parameter of the moment generating function. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:289]{p.\,\pageref*{nt:289}} \\[1pt]
+$B_i(l),G_{i,l},D_i(l)$ & First right count, run and centered first right count in column $i$. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:292]{p.\,\pageref*{nt:292}} \\[1pt]
+$l'$ & Second level used for the increment bound. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:293]{p.\,\pageref*{nt:293}} \\[1pt]
+$J$ & Interval of consecutive column indices for the short sum. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:293]{p.\,\pageref*{nt:293}} \\[1pt]
+$N^{15/16},N^{7/4}$ & Size and range of the increment estimate in one column. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:293]{p.\,\pageref*{nt:293}} \\[1pt]
+$N^{11/8}$ & Bound on the centered sum over a short block of columns. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:293]{p.\,\pageref*{nt:293}} \\[1pt]
+$\lfloor\cdot\rfloor$ & Greatest integer no larger than the argument. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:307]{p.\,\pageref*{nt:307}} \\[1pt]
+$\gamma$ & Excess over the limiting mean score in the box estimate. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:316]{p.\,\pageref*{nt:316}} \\[1pt]
+$k^2$ & Horizontal width of the starting rectangle for paths of length $k$. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:316]{p.\,\pageref*{nt:316}} \\[1pt]
+$\theta,h$ & Relative length and integer length of the prepended interval. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:322]{p.\,\pageref*{nt:322}} \\[1pt]
+$h^2$ & Horizontal scale of each small rectangle. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:322]{p.\,\pageref*{nt:322}} \\[1pt]
+$R_1,R_h$ & First and last right counts along the prepended segment. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:328]{p.\,\pageref*{nt:328}} \\[1pt]
+$r,s,r'$ & Target right coordinate and slope and the nearby admissible right coordinate. & \hyperref[sec:paths]{\S\,\ref*{sec:paths}}\enspace\hyperref[nt:339]{p.\,\pageref*{nt:339}} \\[1pt]
+$\gamma,H$ & Excess above the limiting score per site and minimum left count for the tail bound. & \hyperref[sec:left]{\S\,\ref*{sec:left}}\enspace\hyperref[nt:385]{p.\,\pageref*{nt:385}} \\[1pt]
+$C,c,q$ & Uniform prefactor, positive exponential rate and number of columns in the tail bound. & \hyperref[sec:left]{\S\,\ref*{sec:left}}\enspace\hyperref[nt:385]{p.\,\pageref*{nt:385}} \\[1pt]
+$k$ & Block length. A box has side lengths $k^2$ and $k$. & \hyperref[sec:left]{\S\,\ref*{sec:left}}\enspace\hyperref[nt:397]{p.\,\pageref*{nt:397}} \\[1pt]
+$Z$ & Number of terminal boxes reachable from one starting box in a block. & \hyperref[sec:left]{\S\,\ref*{sec:left}}\enspace\hyperref[nt:399]{p.\,\pageref*{nt:399}} \\[1pt]
+$\mathrm{bad}$ & Event that at least one such path scores at least $(\rho+\gamma/2)k$. & \hyperref[sec:left]{\S\,\ref*{sec:left}}\enspace\hyperref[nt:399]{p.\,\pageref*{nt:399}} \\[1pt]
+$M_j$ & Upper bound on the absolute right count after $j$ steps from the translated box. & \hyperref[sec:left]{\S\,\ref*{sec:left}}\enspace\hyperref[nt:409]{p.\,\pageref*{nt:409}} \\[1pt]
+$W_j(v),v$ & Maximum centered count plus run length in column $j$ over levels from $-v$ to $v$. & \hyperref[sec:left]{\S\,\ref*{sec:left}}\enspace\hyperref[nt:409]{p.\,\pageref*{nt:409}} \\[1pt]
+$M_0$ & Initial deterministic bound $k^2$ in the translated box. & \hyperref[sec:left]{\S\,\ref*{sec:left}}\enspace\hyperref[nt:409]{p.\,\pageref*{nt:409}} \\[1pt]
+$x_j$ & Root mean square of $M_j$. & \hyperref[sec:left]{\S\,\ref*{sec:left}}\enspace\hyperref[nt:415]{p.\,\pageref*{nt:415}} \\[1pt]
+$B(H),p$ & First right count at the chosen left level and the prescribed parity. & \hyperref[sec:left]{\S\,\ref*{sec:left}}\enspace\hyperref[nt:430]{p.\,\pageref*{nt:430}} \\[1pt]
+$r,s$ & Coordinates of the lower corner of the starting box. & \hyperref[sec:left]{\S\,\ref*{sec:left}}\enspace\hyperref[nt:440]{p.\,\pageref*{nt:440}} \\[1pt]
+$b$ & Total left shift determined by earlier columns. & \hyperref[sec:left]{\S\,\ref*{sec:left}}\enspace\hyperref[nt:440]{p.\,\pageref*{nt:440}} \\[1pt]
+$\widetilde B$ & Run sum in the extended column centered at $H$. & \hyperref[sec:left]{\S\,\ref*{sec:left}}\enspace\hyperref[nt:446]{p.\,\pageref*{nt:446}} \\[1pt]
+$A,\beta_k$ & Bounds for the mean terminal box count and its contribution from bad blocks. & \hyperref[sec:left]{\S\,\ref*{sec:left}}\enspace\hyperref[nt:456]{p.\,\pageref*{nt:456}} \\[1pt]
+$\mathbf1$ & Indicator of an event. & \hyperref[sec:left]{\S\,\ref*{sec:left}}\enspace\hyperref[nt:456]{p.\,\pageref*{nt:456}} \\[1pt]
+$J$ & Number of complete blocks of length $k$. & \hyperref[sec:left]{\S\,\ref*{sec:left}}\enspace\hyperref[nt:466]{p.\,\pageref*{nt:466}} \\[1pt]
+$d$ & Number of blocks designated as bad. & \hyperref[sec:left]{\S\,\ref*{sec:left}}\enspace\hyperref[nt:466]{p.\,\pageref*{nt:466}} \\[1pt]
+$\lambda,n$ & Poisson input mean at each site and number of sites in the coverage estimate. & \hyperref[sec:activity]{\S\,\ref*{sec:activity}}\enspace\hyperref[nt:486]{p.\,\pageref*{nt:486}} \\[1pt]
+$O_D(n^{-D}),D$ & Bound by a multiple of $n^{-D}$ for any fixed positive exponent, with a constant allowed to depend on the exponent. & \hyperref[sec:activity]{\S\,\ref*{sec:activity}}\enspace\hyperref[nt:486]{p.\,\pageref*{nt:486}} \\[1pt]
+$\gamma,H$ & Slack in the mean and threshold for a high site, one with at least $H$ actual left departures. & \hyperref[sec:activity]{\S\,\ref*{sec:activity}}\enspace\hyperref[nt:493]{p.\,\pageref*{nt:493}} \\[1pt]
+$[u,v],l$ & Candidate maximal run of high sites and its length. & \hyperref[sec:activity]{\S\,\ref*{sec:activity}}\enspace\hyperref[nt:500]{p.\,\pageref*{nt:500}} \\[1pt]
+$U,V$ & Rightward entries from the left neighbor and leftward entries from the right neighbor. & \hyperref[sec:activity]{\S\,\ref*{sec:activity}}\enspace\hyperref[nt:500]{p.\,\pageref*{nt:500}} \\[1pt]
+$A_l$ & Number of input particles on this run. & \hyperref[sec:activity]{\S\,\ref*{sec:activity}}\enspace\hyperref[nt:500]{p.\,\pageref*{nt:500}} \\[1pt]
+$L_u,R_v$ & Outward counts at the two ends of a maximal high interval. & \hyperref[sec:activity]{\S\,\ref*{sec:activity}}\enspace\hyperref[nt:510]{p.\,\pageref*{nt:510}} \\[1pt]
+$T_i,l'$ & Bound on departures at a low site and index of a run included in the bound. & \hyperref[sec:activity]{\S\,\ref*{sec:activity}}\enspace\hyperref[nt:514]{p.\,\pageref*{nt:514}} \\[1pt]
+$T_{u-1},T_{v+1}$ & Upper bounds on departures at the two low neighbors, when both are interior. & \hyperref[sec:activity]{\S\,\ref*{sec:activity}}\enspace\hyperref[nt:520]{p.\,\pageref*{nt:520}} \\[1pt]
+$z,M$ & Test site and fixed large input prescribed there. & \hyperref[sec:activity]{\S\,\ref*{sec:activity}}\enspace\hyperref[nt:523]{p.\,\pageref*{nt:523}} \\[1pt]
+$a_z,T_z$ & Initial number of particles at the test site and its low-site bound. & \hyperref[sec:activity]{\S\,\ref*{sec:activity}}\enspace\hyperref[nt:525]{p.\,\pageref*{nt:525}} \\[1pt]
+$C e^{-c(l+M)}$ & Exponential bound on the conditional probability for a specified interval. & \hyperref[sec:activity]{\S\,\ref*{sec:activity}}\enspace\hyperref[nt:530]{p.\,\pageref*{nt:530}} \\[1pt]
+$\lceil\cdot\rceil$ & Smallest integer at least as large as its argument. & \hyperref[sec:activity]{\S\,\ref*{sec:activity}}\enspace\hyperref[nt:534]{p.\,\pageref*{nt:534}} \\[1pt]
+$R_u,s_u$ & Possible starting right count and slope in the remaining path. & \hyperref[sec:activity]{\S\,\ref*{sec:activity}}\enspace\hyperref[nt:553]{p.\,\pageref*{nt:553}} \\[1pt]
+$w$ & Window parameter, the integer part of the square root of the interval length. & \hyperref[sec:activity]{\S\,\ref*{sec:activity}}\enspace\hyperref[nt:563]{p.\,\pageref*{nt:563}} \\[1pt]
+$\operatorname{Pois}(\lambda)$ & A Poisson random variable of mean $\lambda$. & \hyperref[sec:activity]{\S\,\ref*{sec:activity}}\enspace\hyperref[nt:563]{p.\,\pageref*{nt:563}} \\[1pt]
+$\log$ & Natural logarithm. & \hyperref[sec:activity]{\S\,\ref*{sec:activity}}\enspace\hyperref[nt:586]{p.\,\pageref*{nt:586}} \\[1pt]
+$\alpha$ & Uniform additions per unit length, strictly above the limiting score. & \hyperref[sec:activity]{\S\,\ref*{sec:activity}}\enspace\hyperref[nt:632]{p.\,\pageref*{nt:632}} \\[1pt]
+$\xi,k$ & Tolerance and fixed block length for the lower bound. & \hyperref[sec:mass]{\S\,\ref*{sec:mass}}\enspace\hyperref[nt:647]{p.\,\pageref*{nt:647}} \\[1pt]
+$d,a,A$ & Expected score per step of a block, its deficit from one and the starting slope divided by $n$ up to rounding. & \hyperref[sec:mass]{\S\,\ref*{sec:mass}}\enspace\hyperref[nt:647]{p.\,\pageref*{nt:647}} \\[1pt]
+$L_1,R_1,s_1$ & Counts and initial slope for the stationary mass construction. & \hyperref[sec:mass]{\S\,\ref*{sec:mass}}\enspace\hyperref[nt:650]{p.\,\pageref*{nt:650}} \\[1pt]
+$f(x),x$ & Quadratic profile for the rescaled counts and fractional position in the interval. & \hyperref[sec:mass]{\S\,\ref*{sec:mass}}\enspace\hyperref[nt:658]{p.\,\pageref*{nt:658}} \\[1pt]
+$G_m,\F_2$ & Additive group of bit configurations and field of two elements. & \hyperref[sec:parity]{\S\,\ref*{sec:parity}}\enspace\hyperref[nt:690]{p.\,\pageref*{nt:690}} \\[1pt]
+$Q_m,\nu_m$ & Kernel adding a vector of visit parities and uniform probability on the bit configurations. & \hyperref[sec:parity]{\S\,\ref*{sec:parity}}\enspace\hyperref[nt:690]{p.\,\pageref*{nt:690}} \\[1pt]
+$Q_m^b(g,\cdot),b,g$ & Law after a fixed positive number $b$ of steps from configuration $g$. & \hyperref[sec:parity]{\S\,\ref*{sec:parity}}\enspace\hyperref[nt:699]{p.\,\pageref*{nt:699}} \\[1pt]
+$i$ & Interior origin of a block. A block ends on the first trial without a two-step return. & \hyperref[sec:parity]{\S\,\ref*{sec:parity}}\enspace\hyperref[nt:704]{p.\,\pageref*{nt:704}} \\[1pt]
+$\text{skeleton}$ & Starting point and succession of nonreturn trials, including the one that reaches a sink. & \hyperref[sec:parity]{\S\,\ref*{sec:parity}}\enspace\hyperref[nt:704]{p.\,\pageref*{nt:704}} \\[1pt]
+$r_i$ & Chance that a trial from $i$ returns in two steps. & \hyperref[sec:parity]{\S\,\ref*{sec:parity}}\enspace\hyperref[nt:715]{p.\,\pageref*{nt:715}} \\[1pt]
+$e_j,d_i$ & Coordinate vector at $j$ and the sum of adjacent coordinate vectors at $i$ and $i+1$. & \hyperref[sec:parity]{\S\,\ref*{sec:parity}}\enspace\hyperref[nt:725]{p.\,\pageref*{nt:725}} \\[1pt]
+$\text{marked block}$ & Block sampled from the fair mixture of no return and a single rightward return. & \hyperref[sec:parity]{\S\,\ref*{sec:parity}}\enspace\hyperref[nt:725]{p.\,\pageref*{nt:725}} \\[1pt]
+$\text{category}$ & Choice of exit sink and required parity of a start in its assigned interval. & \hyperref[sec:parity]{\S\,\ref*{sec:parity}}\enspace\hyperref[nt:743]{p.\,\pageref*{nt:743}} \\[1pt]
+$a_i$ & Distance of the origin to its assigned sink. & \hyperref[sec:parity]{\S\,\ref*{sec:parity}}\enspace\hyperref[nt:758]{p.\,\pageref*{nt:758}} \\[1pt]
+$q_i,j$ & Escape probability in the conditioned skeleton and number of blocks based at $i$. & \hyperref[sec:parity]{\S\,\ref*{sec:parity}}\enspace\hyperref[nt:758]{p.\,\pageref*{nt:758}} \\[1pt]
+$K,a$ & Required number of qualifying paths in each category and distance in the summation bound. & \hyperref[sec:parity]{\S\,\ref*{sec:parity}}\enspace\hyperref[nt:783]{p.\,\pageref*{nt:783}} \\[1pt]
+$R_m$ & Remaining transition kernel after splitting off one third of the uniform law. & \hyperref[sec:parity]{\S\,\ref*{sec:parity}}\enspace\hyperref[nt:820]{p.\,\pageref*{nt:820}} \\[1pt]
+$\ell$ & Number of groups of $b$ steps each in the iterated bound. & \hyperref[sec:parity]{\S\,\ref*{sec:parity}}\enspace\hyperref[nt:820]{p.\,\pageref*{nt:820}} \\[1pt]
+$Q_m^{b\ell}$ & Parity transition after the indicated number of blocks. & \hyperref[sec:parity]{\S\,\ref*{sec:parity}}\enspace\hyperref[nt:820]{p.\,\pageref*{nt:820}} \\[1pt]
+$\alpha,\sigma$ & Additions per unit length and vector of interior counts in the first batch. & \hyperref[sec:coupling]{\S\,\ref*{sec:coupling}}\enspace\hyperref[nt:834]{p.\,\pageref*{nt:834}} \\[1pt]
+$\eta$ & Stable initial configuration before the additions. & \hyperref[sec:coupling]{\S\,\ref*{sec:coupling}}\enspace\hyperref[nt:834]{p.\,\pageref*{nt:834}} \\[1pt]
+$\ell,K'$ & Rounded logarithm of the interval length and number of extra uniform additions. & \hyperref[sec:coupling]{\S\,\ref*{sec:coupling}}\enspace\hyperref[nt:834]{p.\,\pageref*{nt:834}} \\[1pt]
+$P_m^{\lfloor\alpha m\rfloor+K'}$ & Transition after both batches of uniform additions. & \hyperref[sec:coupling]{\S\,\ref*{sec:coupling}}\enspace\hyperref[nt:834]{p.\,\pageref*{nt:834}} \\[1pt]
+$x$ & Initial site of a forced walk, with mean exit time $x(m-x)$. & \hyperref[sec:coupling]{\S\,\ref*{sec:coupling}}\enspace\hyperref[nt:854]{p.\,\pageref*{nt:854}} \\[1pt]
+$\mathbb Z^d,d$ & Integer lattice and its dimension in the higher dimensional question. & \hyperref[sec:questions]{\S\,\ref*{sec:questions}}\enspace\hyperref[nt:925]{p.\,\pageref*{nt:925}} \\[1pt]
+$\liminf,\limsup$ & Lower and upper limits as the right sink tends to infinity. & \hyperref[sec:sep]{\S\,\ref*{sec:sep}}\enspace\hyperref[nt:973]{p.\,\pageref*{nt:973}} \\[1pt]
+$b,\ell$ & Length and number of parity blocks in the separation bound. & \hyperref[sec:sep]{\S\,\ref*{sec:sep}}\enspace\hyperref[nt:982]{p.\,\pageref*{nt:982}} \\[1pt]
+$k,s$ & Excess parameter and number of aggregation steps, $s=m+1+k$. & \hyperref[sec:sep]{\S\,\ref*{sec:sep}}\enspace\hyperref[nt:982]{p.\,\pageref*{nt:982}} \\[1pt]
+$O_\varepsilon(\sqrt m)$ & Bound by a multiple of the square root of $m$ that may depend on the chosen tolerance. & \hyperref[sec:sep]{\S\,\ref*{sec:sep}}\enspace\hyperref[nt:990]{p.\,\pageref*{nt:990}} \\[1pt]
+$T_m$ & Number of arrivals needed for aggregation from the empty state to occupy every interior site. & \hyperref[sec:sep]{\S\,\ref*{sec:sep}}\enspace\hyperref[nt:996]{p.\,\pageref*{nt:996}} \\[1pt]
+$J_1,\ldots,J_N$ & Independent random intervals, their index and their total number. & \hyperref[sec:sep]{\S\,\ref*{sec:sep}}\enspace\hyperref[nt:1004]{p.\,\pageref*{nt:1004}} \\[1pt]
+$F(z),z$ & Number of intervals containing an integer $z$. & \hyperref[sec:sep]{\S\,\ref*{sec:sep}}\enspace\hyperref[nt:1004]{p.\,\pageref*{nt:1004}} \\[1pt]
+$\mathbf 1_A,A$ & Indicator of an event and the event itself. & \hyperref[sec:sep]{\S\,\ref*{sec:sep}}\enspace\hyperref[nt:1004]{p.\,\pageref*{nt:1004}} \\[1pt]
+$\mathbb E$ & Expectation in the random interval estimate. & \hyperref[sec:sep]{\S\,\ref*{sec:sep}}\enspace\hyperref[nt:1004]{p.\,\pageref*{nt:1004}} \\[1pt]
+$X_j,X'_j$ & Integer-valued random variable and an independent copy in the threshold estimate. & \hyperref[sec:sep]{\S\,\ref*{sec:sep}}\enspace\hyperref[nt:1016]{p.\,\pageref*{nt:1016}} \\[1pt]
+$L^2$ & Space of random variables with finite second moment. & \hyperref[sec:sep]{\S\,\ref*{sec:sep}}\enspace\hyperref[nt:1025]{p.\,\pageref*{nt:1025}} \\[1pt]
+$A_j,B_j$ & Left and right endpoints of an integer interval. & \hyperref[sec:sep]{\S\,\ref*{sec:sep}}\enspace\hyperref[nt:1035]{p.\,\pageref*{nt:1035}} \\[1pt]
+$W_z$ & Number of complete paths among the first $s$ that visit an interior site $z$. & \hyperref[sec:sep]{\S\,\ref*{sec:sep}}\enspace\hyperref[nt:1052]{p.\,\pageref*{nt:1052}} \\[1pt]
+$p_z(y),y$ & Chance to hit $z$ before absorption from the starting site $y$. & \hyperref[sec:sep]{\S\,\ref*{sec:sep}}\enspace\hyperref[nt:1052]{p.\,\pageref*{nt:1052}} \\[1pt]
+$p$ & Chance to hit $z$ from a uniform start, including both sinks in the starting set. & \hyperref[sec:sep]{\S\,\ref*{sec:sep}}\enspace\hyperref[nt:1064]{p.\,\pageref*{nt:1064}} \\[1pt]
+$L_z$ & Number of hits of $z$ counted once per path, for one independent walk from each interior site. & \hyperref[sec:sep]{\S\,\ref*{sec:sep}}\enspace\hyperref[nt:1064]{p.\,\pageref*{nt:1064}} \\[1pt]
+$\Lambda_m$ & Kernel completing stabilization from full occupancy with given bits. & \hyperref[sec:sep]{\S\,\ref*{sec:sep}}\enspace\hyperref[nt:1121]{p.\,\pageref*{nt:1121}} \\[1pt]
+$\mu,u$ & Probability subject to the minorization and fraction of mass left uncontrolled. & \hyperref[sec:sep]{\S\,\ref*{sec:sep}}\enspace\hyperref[nt:1131]{p.\,\pageref*{nt:1131}} \\[1pt]
+\end{longtable}
+\endgroup
+
+\end{document}
